@@ -1,0 +1,349 @@
+[
+  {
+    "id": "base",
+    "nome": "Base",
+    "fase": 1,
+    "resumo": "Como ficar em pé para socar e se defender",
+    "oQueE": "A base é a posição dos pés e das pernas. É dela que sai a força do soco e é ela que evita que você perca o equilíbrio. Se a base está errada, todo o resto sai errado.",
+    "passos": [
+      "Comece com os pés juntos, olhando para a frente.",
+      "Dê um passo para trás e para o lado com o pé direito, até a largura dos ombros.",
+      "Vire o pé de trás para fora, a 45°.",
+      "Dobre um pouco os dois joelhos.",
+      "Divida o peso igualmente entre os dois pés."
+    ],
+    "pontosChave": ["Pés na largura dos ombros", "Pé de trás a 45°", "Joelhos levemente dobrados", "Peso dividido entre os dois pés"],
+    "errosComuns": ["Pés em linha reta", "Pernas esticadas", "Peso todo atrás"],
+    "checklist": [
+      "Vejo espaço entre os pés quando olho de frente no espelho",
+      "O pé de trás aponta para fora, na diagonal",
+      "Os joelhos estão soltos, não travados",
+      "Consigo levantar qualquer um dos pés sem cair"
+    ],
+    "exercicio": {
+      "titulo": "Estátua",
+      "material": "Fita crepe",
+      "como": "Cole uma linha de fita no chão. Entre na base com um pé de cada lado da linha e segure 30 segundos. Repita 5 vezes.",
+      "certoQuando": "Os pés nunca ficam em cima da mesma linha e o peso está dividido."
+    }
+  },
+  {
+    "id": "guarda",
+    "nome": "Guarda",
+    "fase": 1,
+    "resumo": "Mãos e braços protegendo o rosto e o corpo",
+    "oQueE": "A guarda é a posição das mãos, dos braços e da cabeça quando você não está socando. Todo golpe sai dela e volta para ela.",
+    "passos": [
+      "Entre na base.",
+      "Suba as mãos até a altura do rosto.",
+      "Feche os cotovelos junto ao corpo.",
+      "Abaixe o queixo e continue olhando para a frente."
+    ],
+    "pontosChave": ["Mãos na altura do rosto", "Cotovelos fechados junto ao corpo", "Queixo baixo"],
+    "errosComuns": ["Baixar a mão que não soca", "Cotovelos abertos", "Queixo alto"],
+    "checklist": [
+      "As duas luvas estão na altura das bochechas",
+      "Os cotovelos apontam para baixo, não para os lados",
+      "O queixo está baixo e os olhos continuam para a frente",
+      "Os ombros estão soltos"
+    ],
+    "exercicio": {
+      "titulo": "Toalha no cotovelo",
+      "material": "Toalha pequena",
+      "como": "Prenda a toalha entre o cotovelo e a costela e faça um round de sombra sem deixar cair. Troque o lado no round seguinte.",
+      "certoQuando": "A toalha não cai."
+    }
+  },
+  {
+    "id": "passo",
+    "nome": "Passo e arrasto",
+    "fase": 1,
+    "resumo": "Andar sem desmontar a base",
+    "oQueE": "É o jeito de se mover no boxe. Um pé dá o passo e o outro desliza atrás, para que você chegue ao novo lugar já pronto para socar.",
+    "passos": [
+      "Entre na base, com a guarda alta.",
+      "Para ir à frente, mova primeiro o pé da frente.",
+      "Arraste o pé de trás a mesma distância.",
+      "Para trás, comece pelo pé de trás. Para o lado, pelo pé daquele lado.",
+      "Confira se a base ficou do mesmo tamanho."
+    ],
+    "pontosChave": ["O pé do lado para onde você vai se move primeiro", "O outro pé acompanha a mesma distância", "Nunca cruzar os pés"],
+    "errosComuns": ["Cruzar os pés", "Pular", "Perder a largura da base"],
+    "checklist": [
+      "O pé certo saiu primeiro em cada direção",
+      "Os pés não se encostaram nem se cruzaram",
+      "A cabeça ficou na mesma altura, sem pulos",
+      "As mãos continuaram no rosto"
+    ],
+    "exercicio": {
+      "titulo": "Quadrado de fita",
+      "material": "Fita crepe",
+      "como": "Marque no chão um quadrado de 1 metro. Percorra os lados com passo e arrasto, 1 minuto em cada sentido.",
+      "certoQuando": "Os pés não se cruzam nem se juntam."
+    }
+  },
+  {
+    "id": "jab",
+    "nome": "Jab",
+    "fase": 1,
+    "numero": 1,
+    "resumo": "Soco reto com a mão da frente",
+    "oQueE": "O jab é o soco reto da mão da frente, o mais rápido e o mais usado. Serve para medir a distância, atrapalhar o outro e abrir caminho para o direto. É o número 1 nas chamadas.",
+    "passos": [
+      "Comece na guarda.",
+      "Estenda o braço da frente em linha reta, sem abrir o cotovelo.",
+      "Gire o punho no fim, com a palma virada para o chão.",
+      "Mantenha a outra mão no rosto o tempo todo.",
+      "Volte pelo mesmo caminho até a guarda."
+    ],
+    "pontosChave": ["Sair reto da guarda", "Girar o punho no fim", "Voltar pelo mesmo caminho"],
+    "errosComuns": ["Abrir o braço antes de socar", "Baixar a outra mão", "Não voltar à guarda"],
+    "checklist": [
+      "O cotovelo não abriu para o lado antes do soco",
+      "A mão direita ficou no rosto",
+      "O ombro esquerdo subiu e protegeu o queixo",
+      "A mão voltou para o rosto, não para a cintura"
+    ],
+    "exercicio": {
+      "titulo": "Alvo de papel",
+      "material": "Papel e fita crepe",
+      "como": "Cole um papel na parede, na altura do seu rosto. Solte o jab devagar, parando a um palmo do papel.",
+      "certoQuando": "O punho vai e volta pela mesma linha e a outra mão fica no rosto."
+    }
+  },
+  {
+    "id": "direto",
+    "nome": "Direto",
+    "fase": 1,
+    "numero": 2,
+    "resumo": "Soco reto e forte com a mão de trás",
+    "oQueE": "O direto é o soco reto da mão de trás. A força começa no pé, passa pelo quadril e pelo ombro e só então chega ao braço. É o número 2 nas chamadas.",
+    "passos": [
+      "Na guarda, gire o pé de trás: o calcanhar levanta e vai para fora.",
+      "Deixe o quadril girar junto com o pé.",
+      "O ombro direito vem para a frente.",
+      "Estenda o braço, gire o punho e pare antes de travar o cotovelo.",
+      "Volte rápido para a guarda."
+    ],
+    "pontosChave": ["Girar o pé de trás e o quadril", "O ombro protege o queixo", "Voltar rápido"],
+    "errosComuns": ["Socar só com o braço", "Inclinar o tronco para a frente", "Travar o cotovelo"],
+    "checklist": [
+      "O calcanhar de trás saiu do chão e foi para fora",
+      "O quadril girou antes de o braço esticar",
+      "A mão esquerda ficou no rosto",
+      "A cabeça não passou da linha do joelho da frente",
+      "O cotovelo terminou com uma folga pequena"
+    ],
+    "exercicio": {
+      "titulo": "Pivô na marca",
+      "material": "Fita crepe",
+      "como": "Cole um X de fita no chão, sob a ponta do pé de trás. Gire sobre ele ao soltar o direto, 10 vezes, devagar.",
+      "certoQuando": "O calcanhar gira para fora e o joelho acompanha."
+    },
+    "exercicioExtra": {
+      "titulo": "Vassoura nos ombros",
+      "material": "Cabo de vassoura",
+      "como": "Apoie o cabo atrás do pescoço, sobre os ombros. Gire o tronco junto com o pé, para cada lado.",
+      "certoQuando": "Quadril e ombros giram juntos, sem o tronco cair para a frente."
+    }
+  },
+  {
+    "id": "bloqueio",
+    "nome": "Bloqueio",
+    "fase": 1,
+    "resumo": "Receber o soco na luva e no braço",
+    "oQueE": "Bloquear é deixar o soco bater na sua luva ou no seu braço, em vez de bater no rosto ou na costela.",
+    "passos": [
+      "Comece na guarda.",
+      "Encoste a luva firme na lateral da cabeça.",
+      "Mantenha o cotovelo baixo, cobrindo a costela.",
+      "Continue com os olhos abertos.",
+      "Volte à guarda."
+    ],
+    "pontosChave": ["Luva firme contra a cabeça", "O cotovelo cobre a costela"],
+    "errosComuns": ["Fechar os olhos", "Afastar a luva do rosto"],
+    "checklist": [
+      "A luva encostou na cabeça, sem espaço",
+      "O cotovelo ficou colado na costela",
+      "Os olhos ficaram abertos"
+    ],
+    "exercicio": {
+      "titulo": "Sombra de bloqueio",
+      "material": "Espelho",
+      "como": "De frente para o espelho, o app chama “bloqueio esquerda” ou “bloqueio direita” e você responde com a luva daquele lado.",
+      "certoQuando": "A luva encosta na cabeça e os olhos continuam no espelho."
+    }
+  },
+  {
+    "id": "gancho",
+    "nome": "Gancho de esquerda",
+    "fase": 2,
+    "numero": 3,
+    "resumo": "Soco curto que vem de lado, com a mão da frente",
+    "oQueE": "O gancho é um soco curto que chega pela lateral. O braço fica dobrado em L e quem leva o soco é o giro do corpo. É o número 3 nas chamadas. O gancho com a mão de trás é o número 4.",
+    "passos": [
+      "Comece na guarda.",
+      "Gire o pé da frente, com o calcanhar para fora.",
+      "Gire o tronco junto com o pé.",
+      "Leve o braço em L na altura do queixo.",
+      "Volte à guarda pelo caminho mais curto."
+    ],
+    "pontosChave": ["Cotovelo na altura do punho", "Girar o pé da frente e o tronco juntos"],
+    "errosComuns": ["Braço aberto demais (soco em arco largo)", "Não girar o pé"],
+    "checklist": [
+      "O antebraço ficou paralelo ao chão",
+      "O pé da frente girou",
+      "A mão direita ficou no rosto",
+      "O soco parou na frente do rosto, sem passar do outro lado"
+    ],
+    "exercicio": {
+      "titulo": "Gancho na lateral do espelho",
+      "material": "Espelho",
+      "como": "Fique de lado para o espelho e faça o gancho em câmera lenta, olhando o braço e o pé.",
+      "certoQuando": "O antebraço fica paralelo ao chão e o pé da frente gira."
+    },
+    "exercicioExtra": {
+      "titulo": "Vassoura nos ombros",
+      "material": "Cabo de vassoura",
+      "como": "Apoie o cabo atrás do pescoço, sobre os ombros. Gire o tronco junto com o pé, para cada lado.",
+      "certoQuando": "Quadril e ombros giram juntos, sem o tronco cair para a frente."
+    }
+  },
+  {
+    "id": "esquiva",
+    "nome": "Esquiva",
+    "fase": 2,
+    "resumo": "Tirar a cabeça da frente do soco",
+    "oQueE": "Esquivar é mover a cabeça só o bastante para o soco passar ao lado. O movimento é pequeno: uma palma da mão já resolve.",
+    "passos": [
+      "Comece na guarda.",
+      "Dobre um pouco os joelhos.",
+      "Leve o tronco e a cabeça uma palma para o lado.",
+      "Continue olhando para a frente.",
+      "Volte à guarda."
+    ],
+    "pontosChave": ["A cabeça sai uma palma para fora da linha", "Joelhos e tronco dobram um pouco"],
+    "errosComuns": ["Abaixar demais", "Olhar para o chão", "Mexer só o pescoço"],
+    "checklist": [
+      "A cabeça saiu da linha do meio do espelho",
+      "Os olhos ficaram para a frente",
+      "Os joelhos dobraram um pouco",
+      "As mãos continuaram no rosto"
+    ],
+    "exercicio": {
+      "titulo": "Batente da porta",
+      "material": "Uma porta",
+      "como": "Fique de frente para o batente, a um braço de distância. Esquive para cada lado, tirando a cabeça da linha dele.",
+      "certoQuando": "A cabeça sai da linha sem olhar para o chão."
+    }
+  },
+  {
+    "id": "aparar",
+    "nome": "Aparar",
+    "fase": 2,
+    "resumo": "Desviar o jab com um toque curto",
+    "oQueE": "Aparar é dar um toque curto no soco do outro para mudar a direção dele. Quem faz isso é a mão de trás, e ela mal sai do rosto.",
+    "passos": [
+      "Comece na guarda.",
+      "Quando o jab chegar perto, dê um toque curto para o lado com a mão de trás.",
+      "Volte a mão ao rosto na hora."
+    ],
+    "pontosChave": ["Toque curto com a mão de trás", "Voltar logo à guarda"],
+    "errosComuns": ["Estender o braço para pegar o soco"],
+    "checklist": [
+      "A mão andou no máximo um palmo",
+      "O braço não esticou para a frente",
+      "A mão voltou ao rosto"
+    ],
+    "exercicio": {
+      "titulo": "Aparar no espelho",
+      "material": "Espelho",
+      "como": "O app chama “jab” e você apara um soco imaginário com a mão de trás.",
+      "certoQuando": "O toque é curto e a mão volta ao rosto."
+    }
+  },
+  {
+    "id": "uppercut",
+    "nome": "Uppercut",
+    "fase": 3,
+    "numero": 5,
+    "resumo": "Soco curto de baixo para cima",
+    "oQueE": "O uppercut sobe em direção ao queixo. A força vem das pernas, que dobram e empurram o chão. Com a mão esquerda é o número 5; com a direita, o número 6.",
+    "passos": [
+      "Comece na guarda.",
+      "Dobre os joelhos, com a mão ainda no alto.",
+      "Suba com as pernas e o quadril.",
+      "Deixe o punho subir com a palma virada para você.",
+      "Volte à guarda."
+    ],
+    "pontosChave": ["Dobrar os joelhos e subir com as pernas e o quadril", "Punho virado para você"],
+    "errosComuns": ["Baixar a mão antes de socar (avisar o golpe)"],
+    "checklist": [
+      "Os joelhos dobraram antes do soco",
+      "A mão não desceu antes de subir",
+      "A palma ficou virada para mim",
+      "A outra mão ficou no rosto"
+    ],
+    "exercicio": {
+      "titulo": "Uppercut com meio agachamento",
+      "material": "Nenhum",
+      "como": "Desça um pouco, como em um meio agachamento, e suba soltando o uppercut, devagar.",
+      "certoQuando": "A mão não desce antes do soco e a força vem das pernas."
+    }
+  },
+  {
+    "id": "pendulo",
+    "nome": "Pêndulo",
+    "fase": 3,
+    "resumo": "Passar por baixo do soco, em U",
+    "oQueE": "O pêndulo serve contra socos que vêm de lado, como o gancho. Você abaixa com as pernas, passa por baixo e sobe do outro lado. A cabeça desenha um U.",
+    "passos": [
+      "Comece na guarda.",
+      "Dobre os joelhos para descer.",
+      "Leve a cabeça para o outro lado por baixo, desenhando um U.",
+      "Suba com as pernas.",
+      "Termine na guarda, olhando para a frente."
+    ],
+    "pontosChave": ["Dobrar os joelhos para descer", "A cabeça passa em U por baixo", "Costas sem curvar demais"],
+    "errosComuns": ["Curvar só a coluna", "Perder o olhar no oponente"],
+    "checklist": [
+      "Desci com os joelhos, não com as costas",
+      "Os olhos ficaram para a frente o tempo todo",
+      "A cabeça subiu do outro lado",
+      "As mãos continuaram no rosto"
+    ],
+    "exercicio": {
+      "titulo": "Barbante",
+      "material": "Barbante",
+      "como": "Estique um barbante na altura do ombro. Ande ao longo dele passando por baixo em U, ida e volta.",
+      "certoQuando": "Desce dobrando os joelhos, com as costas retas."
+    }
+  },
+  {
+    "id": "sair",
+    "nome": "Sair pelo lado",
+    "fase": 3,
+    "resumo": "Sair da frente depois de socar",
+    "oQueE": "Depois de uma combinação, quem fica parado na frente leva o troco. Sair pelo lado é dar um passo lateral, ou girar no pé da frente, e terminar em outro ângulo.",
+    "passos": [
+      "Termine a combinação na guarda.",
+      "Dê um passo para o lado ou gire sobre o pé da frente.",
+      "Traga o outro pé e refaça a base.",
+      "Termine de frente para o oponente, fora da linha dele."
+    ],
+    "pontosChave": ["Sair logo depois da combinação", "Passo lateral ou giro no pé da frente", "Terminar já na base"],
+    "errosComuns": ["Ficar parado na frente após socar"],
+    "checklist": [
+      "Saí assim que o último soco voltou",
+      "Terminei fora da linha onde comecei",
+      "A base ficou na largura certa",
+      "As mãos estavam no rosto durante a saída"
+    ],
+    "exercicio": {
+      "titulo": "Combinação e saída no quadrado de fita",
+      "material": "Fita crepe",
+      "como": "No quadrado de fita de 1 metro, faça 1-2 (jab e direto) e saia para o canto ao lado.",
+      "certoQuando": "Termina fora da linha, já na base."
+    }
+  }
+]

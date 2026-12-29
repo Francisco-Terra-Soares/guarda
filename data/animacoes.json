@@ -1,0 +1,1070 @@
+{
+  "poses": {
+    "emPe": {
+      "quadril": { "x": 0.11, "y": 0.962, "z": 0.1, "giro": 0, "frente": 0, "lado": 0 },
+      "tronco": { "giro": 0, "frente": 0, "lado": 0 },
+      "cabeca": { "giro": 0, "frente": 0, "lado": 0 },
+      "peE": { "x": 0.17, "z": 0.22, "alto": 0, "giro": -8, "calcanhar": 0 },
+      "peD": { "x": 0.05, "z": 0.22, "alto": 0, "giro": 0, "calcanhar": 0 },
+      "bracoE": { "x": 0.215, "y": -0.785, "z": 0.05, "cotovelo": 165, "punho": 0, "ombro": 0 },
+      "bracoD": { "x": -0.215, "y": -0.785, "z": 0.05, "cotovelo": 165, "punho": 0, "ombro": 0 }
+    },
+    "base": {
+      "quadril": { "x": 0, "y": 0.897, "z": -0.01, "giro": -35, "frente": 0, "lado": 0 },
+      "tronco": { "giro": -35, "frente": 3, "lado": 0 },
+      "cabeca": { "giro": 0, "frente": 0, "lado": 0 },
+      "peE": { "x": 0.17, "z": 0.22, "alto": 0, "giro": -12, "calcanhar": 0 },
+      "peD": { "x": -0.17, "z": -0.22, "alto": 0, "giro": -45, "calcanhar": 6 },
+      "bracoE": { "x": 0.185, "y": -0.77, "z": 0.16, "cotovelo": 165, "punho": 0, "ombro": 0 },
+      "bracoD": { "x": -0.19, "y": -0.77, "z": -0.04, "cotovelo": 165, "punho": 0, "ombro": 0 }
+    },
+    "guarda": {
+      "quadril": { "x": 0, "y": 0.897, "z": -0.01, "giro": -35, "frente": 0, "lado": 0 },
+      "tronco": { "giro": -35, "frente": 6, "lado": 0 },
+      "cabeca": { "giro": 0, "frente": 13, "lado": 0 },
+      "peE": { "x": 0.17, "z": 0.22, "alto": 0, "giro": -12, "calcanhar": 0 },
+      "peD": { "x": -0.17, "z": -0.22, "alto": 0, "giro": -45, "calcanhar": 6 },
+      "bracoE": { "x": 0.087, "y": -0.07, "z": 0.2, "cotovelo": 10, "punho": 0, "ombro": 0.015 },
+      "bracoD": { "x": -0.087, "y": -0.07, "z": 0.15, "cotovelo": 10, "punho": 0, "ombro": 0.015 }
+    }
+  },
+  "movimentos": {
+    "base": {
+      "nome": "Base",
+      "vista": "cima",
+      "duracao": 5.2,
+      "fantasma": null,
+      "quadros": [
+        { "t": 0, "pose": "emPe" },
+        { "t": 0.7, "pose": "emPe" },
+        { "t": 1.05, "peD": { "x": -0.07, "z": 0, "alto": 0.05 }, "quadril": { "x": 0.09, "y": 0.955, "z": 0.08 } },
+        { "t": 1.5, "peD": { "x": -0.17, "z": -0.22, "alto": 0, "giro": 0, "calcanhar": 8 }, "quadril": { "x": 0.02, "y": 0.92, "z": -0.05, "giro": -5 }, "tronco": { "giro": -5 } },
+        { "t": 2.0, "peD": { "giro": 0, "calcanhar": 8 }, "quadril": { "x": 0.01, "y": 0.922, "z": -0.05, "giro": -5 }, "tronco": { "giro": -5 } },
+        { "t": 2.7, "peD": { "giro": -45, "calcanhar": 4 }, "quadril": { "y": 0.93, "giro": -35 }, "tronco": { "giro": -35, "frente": 0 } },
+        { "t": 3.1, "quadril": { "x": 0, "y": 0.93, "z": -0.03 }, "peD": { "calcanhar": 4 } },
+        { "t": 3.8, "pose": "base" },
+        { "t": 5.2, "pose": "base" }
+      ],
+      "etapas": [
+        { "ate": 0.7, "texto": "1. Pés juntos, olhando para a frente", "destaque": ["peE", "peD", "pontaE", "pontaD"], "verPes": true, "marcas": [] },
+        { "ate": 1.75, "texto": "2. Passo para trás, um pé de cada lado da linha", "destaque": ["peD", "pontaD", "pernaD"], "verPes": true, "marcas": ["fita"] },
+        { "ate": 2.9, "texto": "3. Pé de trás vira para fora, a 45°", "destaque": ["peD", "pontaD"], "verPes": true, "marcas": ["fita", "angulo"] },
+        { "ate": 3.85, "texto": "4. Joelhos dobram um pouco", "destaque": ["pernaE", "pernaD"], "marcas": ["fita"] },
+        { "ate": 5.2, "texto": "Base pronta: peso dividido nos dois pés", "destaque": ["peE", "peD"], "verPes": true, "marcas": ["fita", "angulo"] }
+      ],
+      "erros": [
+        {
+          "nome": "Pés em linha reta",
+          "explica": "Com um pé atrás do outro, qualquer empurrão de lado derruba. Deixe espaço entre os pés, um de cada lado da linha.",
+          "vista": "cima",
+          "duracao": 5.2,
+          "quadros": [
+            { "t": 0, "peD": "emPe", "quadril": "emPe", "tronco": "emPe" },
+            { "t": 0.7, "peD": "emPe", "quadril": "emPe", "tronco": "emPe" },
+            { "t": 1.05, "peD": { "x": 0.1, "z": 0, "alto": 0.05 } },
+            { "t": 1.6, "peD": { "x": 0.16, "z": -0.26, "alto": 0, "giro": 0, "calcanhar": 10 }, "quadril": { "x": 0.15, "y": 0.905, "z": -0.05, "giro": -10, "lado": 0 }, "tronco": { "giro": -10, "lado": 0 } },
+            { "t": 2.3, "peD": { "giro": -45, "calcanhar": 6 }, "quadril": { "x": 0.14, "y": 0.9, "giro": -35, "lado": 0 }, "tronco": { "giro": -35, "lado": 0 } },
+            { "t": 2.9, "quadril": { "x": 0.2, "lado": 3 }, "tronco": { "lado": 10 } },
+            { "t": 3.6, "quadril": { "x": 0.09, "lado": -4 }, "tronco": { "lado": -12 } },
+            { "t": 4.3, "quadril": { "x": 0.19, "lado": 3 }, "tronco": { "lado": 8 } },
+            { "t": 5.2, "peD": { "x": 0.16, "z": -0.26, "giro": -45, "calcanhar": 6 }, "quadril": { "x": 0.14, "y": 0.9, "z": -0.03, "giro": -35, "lado": 0 }, "tronco": { "giro": -35, "lado": 0 } }
+          ],
+          "etapas": [
+            { "ate": 2.3, "texto": "O pé de trás cai na mesma linha do pé da frente", "destaque": ["peE", "peD", "pontaE", "pontaD"], "verPes": true },
+            { "ate": 5.2, "texto": "Sem largura, o corpo balança para os lados", "destaque": ["peE", "peD", "pontaE", "pontaD"], "verPes": true }
+          ]
+        },
+        {
+          "nome": "Pernas esticadas",
+          "explica": "Joelho travado não empurra o chão nem amortece. Solte os joelhos até sentir as coxas trabalhando.",
+          "vista": "lateral",
+          "duracao": 5.2,
+          "quadros": [
+            { "t": 0, "quadril": "emPe", "peD": "emPe" },
+            { "t": 0.7, "quadril": "emPe", "peD": "emPe" },
+            { "t": 1.05, "peD": { "x": -0.06, "z": 0.06, "alto": 0.05 } },
+            { "t": 1.6, "peD": { "x": -0.15, "z": -0.1, "alto": 0, "giro": 0 }, "quadril": { "x": 0.02, "y": 0.94, "z": -0.01, "giro": -5 } },
+            { "t": 2.6, "peD": { "giro": -45 }, "quadril": { "x": 0.01, "y": 0.941, "z": -0.02, "giro": -35 } },
+            { "t": 5.2, "peD": { "x": -0.15, "z": -0.1, "giro": -45 }, "quadril": { "x": 0.01, "y": 0.941, "z": -0.02, "giro": -35 } }
+          ],
+          "etapas": [
+            { "ate": 2.6, "texto": "O passo sai, mas as pernas continuam retas", "destaque": ["pernaE", "pernaD"] },
+            { "ate": 5.2, "texto": "Joelhos travados: sem força e sem equilíbrio", "destaque": ["pernaE", "pernaD"] }
+          ]
+        },
+        {
+          "nome": "Peso todo atrás",
+          "explica": "Se o corpo cai sobre a perna de trás, o soco sai fraco e você demora para andar. O umbigo fica no meio dos dois pés.",
+          "vista": "lateral",
+          "duracao": 5.2,
+          "quadros": [
+            { "t": 0, "quadril": "emPe", "tronco": "emPe", "peE": "emPe" },
+            { "t": 0.7, "quadril": "emPe", "tronco": "emPe", "peE": "emPe" },
+            { "t": 1.5, "quadril": { "x": 0.02, "y": 0.92, "z": -0.05, "giro": -5 }, "tronco": { "giro": -5, "frente": 0 } },
+            { "t": 2.6, "quadril": { "x": -0.02, "y": 0.9, "z": -0.06, "giro": -35 }, "tronco": { "giro": -35, "frente": -3 } },
+            { "t": 3.6, "quadril": { "x": -0.07, "y": 0.84, "z": -0.2 }, "tronco": { "frente": -10 } },
+            { "t": 5.2, "quadril": { "x": -0.07, "y": 0.84, "z": -0.2, "giro": -35, "frente": 0, "lado": 0 }, "tronco": { "giro": -35, "frente": -10, "lado": 0 }, "peE": "emPe" }
+          ],
+          "etapas": [
+            { "ate": 2.6, "texto": "O corpo vai junto com o pé de trás", "destaque": ["pernaD", "quadril"] },
+            { "ate": 5.2, "texto": "Peso atrás: a perna da frente fica solta", "destaque": ["pernaD", "quadril"] }
+          ]
+        }
+      ],
+      "camera": { "cima": { "dist": 2.8, "alvoY": 0.2 } }
+    },
+    "guarda": {
+      "nome": "Guarda",
+      "vista": "frente",
+      "duracao": 4.6,
+      "fantasma": null,
+      "quadros": [
+        { "t": 0, "pose": "base" },
+        { "t": 0.6, "pose": "base" },
+        { "t": 1.0, "bracoE": { "x": 0.25, "y": -0.42, "z": 0.3, "cotovelo": 45, "ombro": 0.005 }, "bracoD": { "x": -0.29, "y": -0.42, "z": 0.12, "cotovelo": 45, "ombro": 0.005 } },
+        { "t": 1.45, "bracoE": { "x": 0.11, "y": -0.03, "z": 0.21, "cotovelo": 44, "punho": 15, "ombro": 0.015 }, "bracoD": { "x": -0.11, "y": -0.03, "z": 0.15, "cotovelo": 44, "punho": 15, "ombro": 0.015 }, "cabeca": { "frente": -6 }, "tronco": { "frente": 4 } },
+        { "t": 1.9, "bracoE": { "x": 0.11, "y": -0.03, "z": 0.21, "cotovelo": 44, "punho": 15 }, "bracoD": { "x": -0.11, "y": -0.03, "z": 0.15, "cotovelo": 44, "punho": 15 } },
+        { "t": 2.5, "bracoE": "guarda", "bracoD": "guarda", "cabeca": { "frente": -6 }, "tronco": { "frente": 4 } },
+        { "t": 2.75, "cabeca": { "frente": -6 } },
+        { "t": 3.3, "pose": "guarda" },
+        { "t": 4.6, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.6, "texto": "1. Comece na base", "destaque": ["pernaE", "pernaD"] },
+        { "ate": 1.75, "texto": "2. Mãos sobem até o rosto", "destaque": ["maoE", "maoD"] },
+        { "ate": 2.65, "texto": "3. Cotovelos fecham junto ao corpo", "destaque": ["cotoveloE", "cotoveloD", "bracoE", "bracoD"] },
+        { "ate": 3.4, "texto": "4. Queixo desce, olhos para a frente", "destaque": ["cabeca"] },
+        { "ate": 4.6, "texto": "Guarda pronta", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Baixar a mão que não soca",
+          "explica": "Quando uma mão soca, a outra precisa ficar no rosto. Se ela desce, o seu queixo fica aberto.",
+          "vista": "frente",
+          "duracao": 2.6,
+          "quadros": [
+            { "t": 0, "pose": "guarda" },
+            { "t": 0.4, "pose": "guarda" },
+            { "t": 0.9, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.73, "cotovelo": 22, "punho": 88, "ombro": 0.05 }, "bracoD": { "x": -0.14, "y": -0.42, "z": 0.17, "cotovelo": 25 }, "tronco": { "giro": -46 }, "cabeca": { "giro": 0 } },
+            { "t": 1.15, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.73, "cotovelo": 22, "punho": 88, "ombro": 0.05 }, "bracoD": { "x": -0.14, "y": -0.45, "z": 0.17, "cotovelo": 25 }, "tronco": { "giro": -46 } },
+            { "t": 1.8, "bracoE": "guarda", "tronco": "guarda", "bracoD": { "x": -0.14, "y": -0.42, "z": 0.17, "cotovelo": 25 } },
+            { "t": 2.6, "pose": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.4, "texto": "Na guarda, tudo certo", "destaque": [] },
+            { "ate": 2.6, "texto": "A mão que não soca caiu e abriu o rosto", "destaque": ["maoD", "bracoD"] }
+          ]
+        },
+        {
+          "nome": "Cotovelos abertos",
+          "explica": "Cotovelo aberto deixa as costelas à mostra. Aponte os cotovelos para o chão.",
+          "vista": "frente",
+          "duracao": 4.6,
+          "quadros": [
+            { "t": 0, "bracoE": "base", "bracoD": "base" },
+            { "t": 0.6, "bracoE": "base", "bracoD": "base" },
+            { "t": 1.6, "bracoE": { "x": 0.12, "y": -0.04, "z": 0.2, "cotovelo": 74, "punho": 20, "ombro": 0.015 }, "bracoD": { "x": -0.12, "y": -0.04, "z": 0.14, "cotovelo": 74, "punho": 20, "ombro": 0.015 } },
+            { "t": 4.6, "bracoE": { "x": 0.12, "y": -0.04, "z": 0.2, "cotovelo": 74, "punho": 20, "ombro": 0.015 }, "bracoD": { "x": -0.12, "y": -0.04, "z": 0.14, "cotovelo": 74, "punho": 20, "ombro": 0.015 } }
+          ],
+          "etapas": [
+            { "ate": 1.6, "texto": "As mãos sobem", "destaque": ["maoE", "maoD"] },
+            { "ate": 4.6, "texto": "Cotovelos para os lados: costelas abertas", "destaque": ["cotoveloE", "cotoveloD", "bracoE", "bracoD"] }
+          ]
+        },
+        {
+          "nome": "Queixo alto",
+          "explica": "O queixo levantado é o alvo mais fácil. Abaixe o queixo e olhe por cima das luvas.",
+          "vista": "lateral",
+          "duracao": 4.6,
+          "quadros": [
+            { "t": 0, "cabeca": "base", "tronco": "base" },
+            { "t": 1.6, "cabeca": "base", "tronco": "base" },
+            { "t": 2.6, "cabeca": { "giro": 0, "frente": -22, "lado": 0 }, "tronco": { "giro": -35, "frente": -2, "lado": 0 } },
+            { "t": 4.6, "cabeca": { "giro": 0, "frente": -22, "lado": 0 }, "tronco": { "giro": -35, "frente": -2, "lado": 0 } }
+          ],
+          "etapas": [
+            { "ate": 1.9, "texto": "As mãos sobem e os cotovelos fecham", "destaque": ["maoE", "maoD"] },
+            { "ate": 4.6, "texto": "O queixo ficou para cima, sem proteção", "destaque": ["cabeca"] }
+          ]
+        }
+      ],
+      "camera": { "cima": { "dist": 2.8, "alvoY": 0.2 } }
+    },
+    "passo": {
+      "nome": "Passo e arrasto",
+      "vista": "cima",
+      "duracao": 5.4,
+      "fantasma": null,
+      "camera": { "cima": { "dist": 3.0, "alvoY": 0.2, "alvoZ": 0.14 } },
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "quadril": "guarda" },
+        { "t": 0.4, "peE": { "x": 0.17, "z": 0.22, "alto": 0 } },
+        { "t": 0.6, "peE": { "alto": 0.035 } },
+        { "t": 0.8, "peE": { "x": 0.17, "z": 0.38, "alto": 0 } },
+        { "t": 0.8, "peD": { "x": -0.17, "z": -0.22, "alto": 0 } },
+        { "t": 0.8, "quadril": { "z": 0.05, "y": 0.885 } },
+        { "t": 1.025, "peD": { "alto": 0.012 } },
+        { "t": 1.25, "peD": { "x": -0.17, "z": -0.06, "alto": 0 } },
+        { "t": 1.25, "quadril": { "z": 0.15, "y": 0.897 } },
+        { "t": 1.6, "peD": { "x": -0.17, "z": -0.06, "alto": 0 } },
+        { "t": 1.6, "quadril": { "z": 0.15, "y": 0.897 } },
+        { "t": 1.8, "peD": { "alto": 0.035 } },
+        { "t": 2.0, "peD": { "x": -0.17, "z": -0.22, "alto": 0 } },
+        { "t": 2.0, "peE": { "x": 0.17, "z": 0.38, "alto": 0 } },
+        { "t": 2.0, "quadril": { "z": 0.09, "y": 0.885 } },
+        { "t": 2.225, "peE": { "alto": 0.012 } },
+        { "t": 2.45, "peE": { "x": 0.17, "z": 0.22, "alto": 0 } },
+        { "t": 2.45, "quadril": { "z": -0.01, "y": 0.897, "x": 0 } },
+        { "t": 2.8, "peE": { "x": 0.17, "z": 0.22, "alto": 0 } },
+        { "t": 2.8, "quadril": { "z": -0.01, "y": 0.897, "x": 0 } },
+        { "t": 3.0, "peE": { "alto": 0.035 } },
+        { "t": 3.2, "peE": { "x": 0.33, "z": 0.22, "alto": 0 } },
+        { "t": 3.2, "peD": { "x": -0.17, "z": -0.22, "alto": 0 } },
+        { "t": 3.2, "quadril": { "x": 0.06, "y": 0.885 } },
+        { "t": 3.425, "peD": { "alto": 0.012 } },
+        { "t": 3.65, "peD": { "x": -0.010000000000000009, "z": -0.22, "alto": 0 } },
+        { "t": 3.65, "quadril": { "x": 0.16, "y": 0.897 } },
+        { "t": 4.0, "peD": { "x": -0.010000000000000009, "z": -0.22, "alto": 0 } },
+        { "t": 4.0, "quadril": { "x": 0.16, "y": 0.897 } },
+        { "t": 4.2, "peD": { "alto": 0.035 } },
+        { "t": 4.4, "peD": { "x": -0.17, "z": -0.22, "alto": 0 } },
+        { "t": 4.4, "peE": { "x": 0.33, "z": 0.22, "alto": 0 } },
+        { "t": 4.4, "quadril": { "x": 0.1, "y": 0.885 } },
+        { "t": 4.625, "peE": { "alto": 0.012 } },
+        { "t": 4.85, "peE": { "x": 0.17, "z": 0.22, "alto": 0 } },
+        { "t": 4.85, "quadril": "guarda" },
+        { "t": 5.4, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "Comece na guarda", "destaque": [] },
+        { "ate": 0.8, "texto": "Frente: o pé da frente sai primeiro", "destaque": ["peE", "pontaE"], "verPes": true, "setas": [{ "reta": [0.42, 0.1, 0.42, 0.42] }] },
+        { "ate": 1.6, "texto": "O pé de trás acompanha", "destaque": ["peD", "pontaD"], "verPes": true, "setas": [{ "reta": [0.42, 0.1, 0.42, 0.42] }] },
+        { "ate": 2.0, "texto": "Trás: o pé de trás sai primeiro", "destaque": ["peD", "pontaD"], "verPes": true, "setas": [{ "reta": [0.42, 0.42, 0.42, 0.1] }] },
+        { "ate": 2.8, "texto": "O pé da frente acompanha", "destaque": ["peE", "pontaE"], "verPes": true, "setas": [{ "reta": [0.42, 0.42, 0.42, 0.1] }] },
+        { "ate": 3.2, "texto": "Esquerda: o pé esquerdo sai primeiro", "destaque": ["peE", "pontaE"], "verPes": true, "setas": [{ "reta": [-0.05, 0.62, 0.27, 0.62] }] },
+        { "ate": 4.0, "texto": "O pé direito acompanha", "destaque": ["peD", "pontaD"], "verPes": true, "setas": [{ "reta": [-0.05, 0.62, 0.27, 0.62] }] },
+        { "ate": 4.4, "texto": "Direita: o pé direito sai primeiro", "destaque": ["peD", "pontaD"], "verPes": true, "setas": [{ "reta": [0.27, 0.62, -0.05, 0.62] }] },
+        { "ate": 5.4, "texto": "O pé esquerdo acompanha: base igual à do começo", "destaque": ["peE", "pontaE"], "verPes": true, "setas": [{ "reta": [0.27, 0.62, -0.05, 0.62] }] }
+      ],
+      "erros": [
+        {
+          "nome": "Cruzar os pés",
+          "explica": "Com as pernas cruzadas, qualquer toque derruba você. Para ir à esquerda, o pé esquerdo sai primeiro.",
+          "vista": "cima",
+          "duracao": 3.6,
+          "camera": { "cima": { "dist": 3.4, "alvoY": 0.2 } },
+          "quadros": [
+            { "t": 0, "peE": "guarda", "peD": "guarda", "quadril": "guarda", "tronco": "guarda" },
+            { "t": 0.5, "peE": "guarda", "peD": "guarda", "quadril": "guarda", "tronco": "guarda" },
+            { "t": 0.5, "peD": { "x": -0.17, "z": -0.22, "alto": 0 } },
+            { "t": 0.85, "peD": { "alto": 0.035 } },
+            { "t": 1.2, "peD": { "x": 0.34, "z": -0.2, "alto": 0 } },
+            { "t": 1.2, "quadril": { "x": 0.13, "y": 0.87 }, "tronco": { "lado": 0 } },
+            { "t": 1.7, "quadril": { "x": 0.2 }, "tronco": { "lado": 9 } },
+            { "t": 2.2, "quadril": { "x": 0.17, "y": 0.865 }, "tronco": { "lado": -4 } },
+            { "t": 2.2, "peE": { "x": 0.17, "z": 0.22, "alto": 0 } },
+            { "t": 2.5, "peE": { "alto": 0.035 } },
+            { "t": 2.8, "peE": { "x": 0.52, "z": 0.22, "alto": 0 } },
+            { "t": 2.8, "quadril": { "x": 0.36 }, "tronco": { "lado": 0 } },
+            { "t": 3.6, "peE": { "x": 0.52 }, "peD": { "x": 0.34, "z": -0.2 }, "quadril": { "x": 0.4, "y": 0.89 }, "tronco": { "lado": 0 } }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 1.45, "texto": "O pé de trás passa por trás do outro", "destaque": ["peD", "pontaD", "pernaD"], "verPes": true },
+            { "ate": 2.2, "texto": "Pernas cruzadas: sem equilíbrio", "destaque": ["peE", "peD", "pontaE", "pontaD"], "verPes": true },
+            { "ate": 3.6, "texto": "Os pés terminam quase juntos", "destaque": ["peE", "peD", "pontaE", "pontaD"], "verPes": true }
+          ]
+        },
+        {
+          "nome": "Pular",
+          "explica": "No ar você não consegue socar nem se defender. Deslize os pés rente ao chão, sem subir a cabeça.",
+          "vista": "lateral",
+          "duracao": 2.6,
+          "quadros": [
+            { "t": 0, "peE": "guarda", "peD": "guarda", "quadril": "guarda" },
+            { "t": 0.4, "peE": "guarda", "peD": "guarda", "quadril": "guarda" },
+            { "t": 0.7, "quadril": { "y": 0.85, "z": 0.02 }, "peE": { "alto": 0, "z": 0.22, "calcanhar": 0 }, "peD": { "alto": 0, "z": -0.22, "calcanhar": 10 } },
+            { "t": 1.0, "quadril": { "y": 1.02, "z": 0.1 }, "peE": { "alto": 0.11, "z": 0.32, "calcanhar": 28 }, "peD": { "alto": 0.12, "z": -0.12, "calcanhar": 32 } },
+            { "t": 1.3, "quadril": { "y": 0.82, "z": 0.15 }, "peE": { "alto": 0, "z": 0.38, "calcanhar": 0 }, "peD": { "alto": 0, "z": -0.06, "calcanhar": 6 } },
+            { "t": 1.7, "quadril": { "y": 0.897, "z": 0.15 } },
+            { "t": 2.6, "quadril": { "y": 0.897, "z": 0.15 }, "peE": { "alto": 0, "z": 0.38, "calcanhar": 0 }, "peD": { "alto": 0, "z": -0.06, "calcanhar": 6 } }
+          ],
+          "etapas": [
+            { "ate": 0.7, "texto": "Na guarda", "destaque": [] },
+            { "ate": 1.3, "texto": "Os dois pés saem do chão ao mesmo tempo", "destaque": ["peE", "peD", "pontaE", "pontaD"], "verPes": true },
+            { "ate": 2.6, "texto": "Ele cai pesado e fica parado", "destaque": ["pernaE", "pernaD"] }
+          ]
+        },
+        {
+          "nome": "Perder a largura da base",
+          "explica": "O pé que acompanha anda a mesma distância do primeiro. Se ele chega perto demais, a base some.",
+          "vista": "cima",
+          "duracao": 3.0,
+          "camera": { "cima": { "dist": 2.8, "alvoY": 0.2 } },
+          "quadros": [
+            { "t": 0, "peE": "guarda", "peD": "guarda", "quadril": "guarda", "tronco": "guarda" },
+            { "t": 0.4, "peE": "guarda", "peD": "guarda", "quadril": "guarda", "tronco": "guarda" },
+            { "t": 0.4, "peE": { "x": 0.17, "z": 0.22, "alto": 0 } },
+            { "t": 0.6, "peE": { "alto": 0.035 } },
+            { "t": 0.8, "peE": { "x": 0.17, "z": 0.38, "alto": 0 } },
+            { "t": 0.8, "peD": { "x": -0.17, "z": -0.22, "alto": 0 } },
+            { "t": 0.8, "quadril": { "z": 0.05, "y": 0.885 } },
+            { "t": 1.1, "peD": { "alto": 0.02 } },
+            { "t": 1.4, "peD": { "x": 0.03, "z": 0.2, "alto": 0 } },
+            { "t": 1.4, "quadril": { "x": 0.08, "z": 0.2, "y": 0.93 }, "tronco": { "lado": 0 } },
+            { "t": 1.9, "quadril": { "x": 0.13 }, "tronco": { "lado": 9 } },
+            { "t": 2.4, "quadril": { "x": 0.06 }, "tronco": { "lado": -8 } },
+            { "t": 3.0, "peE": { "x": 0.17, "z": 0.38 }, "peD": { "x": 0.03, "z": 0.2 }, "quadril": { "x": 0.08, "z": 0.2, "y": 0.93 }, "tronco": { "lado": 0 } }
+          ],
+          "etapas": [
+            { "ate": 0.8, "texto": "O pé da frente avança", "destaque": ["peE", "pontaE"], "verPes": true },
+            { "ate": 1.4, "texto": "O pé de trás anda demais", "destaque": ["peD", "pontaD"], "verPes": true },
+            { "ate": 3.0, "texto": "Pés juntos: a base sumiu", "destaque": ["peE", "peD", "pontaE", "pontaD"], "verPes": true }
+          ]
+        }
+      ]
+    },
+    "jab": {
+      "nome": "Jab",
+      "vista": "lateral",
+      "duracao": 2.1,
+      "fantasma": "guarda",
+      "caminho": { "mao": "maoE", "de": 0.4, "ate": 0.9 },
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.65, "bracoE": { "punho": 8, "cotovelo": 12 } },
+        { "t": 0.9, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.735, "cotovelo": 22, "punho": 88, "ombro": 0.055 }, "tronco": { "giro": -47, "frente": 7 }, "quadril": { "giro": -40, "z": 0.015 } },
+        { "t": 1.08, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.735, "cotovelo": 22, "punho": 88, "ombro": 0.055 }, "tronco": { "giro": -47, "frente": 7 }, "quadril": { "giro": -40, "z": 0.015 } },
+        { "t": 1.6, "pose": "guarda" },
+        { "t": 2.1, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "1. Comece na guarda", "destaque": [] },
+        { "ate": 0.74, "texto": "2. O braço da frente sai reto", "destaque": ["maoE", "bracoE", "cotoveloE"] },
+        { "ate": 1.08, "texto": "3. O punho gira no fim, palma para baixo", "destaque": ["maoE", "ombroE"] },
+        { "ate": 1.6, "texto": "4. Volta pelo mesmo caminho", "destaque": ["maoE", "bracoE", "cotoveloE"] },
+        { "ate": 2.1, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Abrir o braço antes de socar",
+          "explica": "O cotovelo que abre avisa o soco e tira a força. Ele deve ficar apontado para o chão até o braço quase esticar.",
+          "vista": "frente",
+          "duracao": 2.4,
+          "caminho": { "mao": "maoE", "de": 0.4, "ate": 1.2 },
+          "quadros": [
+            { "t": 0, "bracoE": "guarda" },
+            { "t": 0.4, "bracoE": "guarda" },
+            { "t": 0.8, "bracoE": { "x": 0.27, "y": -0.07, "z": 0.3, "cotovelo": 88, "punho": 70 } },
+            { "t": 1.2, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.67, "cotovelo": 80, "punho": 40, "ombro": 0.03 } },
+            { "t": 1.35, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.67, "cotovelo": 80, "punho": 40, "ombro": 0.03 } },
+            { "t": 1.9, "bracoE": "guarda" },
+            { "t": 2.4, "bracoE": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.4, "texto": "Na guarda", "destaque": [] },
+            { "ate": 0.95, "texto": "O cotovelo abriu para o lado antes do soco", "destaque": ["cotoveloE", "bracoE"] },
+            { "ate": 2.4, "texto": "O soco chega em curva e sem força", "destaque": ["cotoveloE", "bracoE", "maoE"] }
+          ]
+        },
+        {
+          "nome": "Baixar a outra mão",
+          "explica": "A mão direita precisa ficar no rosto durante todo o jab. Cole a luva na bochecha.",
+          "vista": "frente",
+          "duracao": 2.1,
+          "quadros": [
+            { "t": 0, "bracoD": "guarda" },
+            { "t": 0.4, "bracoD": "guarda" },
+            { "t": 0.9, "bracoD": { "x": -0.15, "y": -0.44, "z": 0.16, "cotovelo": 25 } },
+            { "t": 1.3, "bracoD": { "x": -0.15, "y": -0.44, "z": 0.16, "cotovelo": 25 } },
+            { "t": 1.95, "bracoD": "guarda" },
+            { "t": 2.1, "bracoD": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.4, "texto": "Na guarda", "destaque": [] },
+            { "ate": 2.1, "texto": "A mão de trás caiu e o rosto ficou aberto", "destaque": ["maoD", "bracoD"] }
+          ]
+        },
+        {
+          "nome": "Não voltar à guarda",
+          "explica": "Depois do soco, a mão volta para o rosto, não para a cintura. Pense em puxar de volta tão rápido quanto soltou.",
+          "vista": "lateral",
+          "duracao": 2.8,
+          "caminho": { "mao": "maoE", "de": 1.05, "ate": 1.7 },
+          "quadros": [
+            { "t": 0, "bracoE": "guarda" },
+            { "t": 0.4, "bracoE": "guarda" },
+            { "t": 0.9, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.735, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+            { "t": 1.05, "bracoE": { "x": -0.02, "y": -0.06, "z": 0.735, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+            { "t": 1.7, "bracoE": { "x": 0.14, "y": -0.5, "z": 0.3, "cotovelo": 25, "punho": 20, "ombro": 0 } },
+            { "t": 2.8, "bracoE": { "x": 0.14, "y": -0.5, "z": 0.3, "cotovelo": 25, "punho": 20, "ombro": 0 } }
+          ],
+          "etapas": [
+            { "ate": 1.05, "texto": "O jab sai certo", "destaque": ["maoE", "bracoE"] },
+            { "ate": 2.8, "texto": "Mas a mão cai para a cintura em vez de voltar ao rosto", "destaque": ["maoE", "bracoE"] }
+          ]
+        }
+      ]
+    },
+    "direto": {
+      "nome": "Direto",
+      "vista": "lateral",
+      "duracao": 2.7,
+      "fantasma": "guarda",
+      "caminho": { "mao": "maoD", "de": 0.75, "ate": 1.2 },
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.55, "quadril": { "giro": -35 } },
+        { "t": 0.65, "tronco": { "giro": -35, "frente": 6 } },
+        { "t": 0.78, "bracoD": "guarda" },
+        { "t": 0.8, "peD": { "giro": -8, "calcanhar": 32 } },
+        { "t": 0.95, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 } },
+        { "t": 1.0, "bracoD": { "punho": 12, "cotovelo": 16 } },
+        { "t": 1.12, "tronco": { "giro": 36, "frente": 8 } },
+        { "t": 1.2, "peD": { "giro": -8, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 }, "tronco": { "giro": 36, "frente": 8 }, "bracoD": { "x": 0.01, "y": -0.06, "z": 0.703, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+        { "t": 1.4, "peD": { "giro": -8, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 }, "tronco": { "giro": 36, "frente": 8 }, "bracoD": { "x": 0.01, "y": -0.06, "z": 0.703, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+        { "t": 2.0, "bracoD": "guarda" },
+        { "t": 2.1, "pose": "guarda" },
+        { "t": 2.7, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "Comece na guarda", "destaque": [] },
+        { "ate": 0.68, "texto": "1. Pé de trás gira: calcanhar para fora", "destaque": ["peD", "pontaD"], "verPes": true, "setas": [{ "em": "peD", "de": 130, "ate": 188, "raio": 0.25 }] },
+        { "ate": 0.92, "texto": "2. Quadril gira", "destaque": ["quadril", "pernaD"], "setas": [{ "em": "quadril", "de": 215, "ate": 300, "raio": 0.27 }, { "em": "peD", "de": 130, "ate": 188, "raio": 0.25 }] },
+        { "ate": 1.4, "texto": "3. Braço estende e o punho gira", "destaque": ["maoD", "bracoD", "cotoveloD", "ombroD"], "setas": [{ "em": "ombros", "de": 230, "ate": 318, "raio": 0.32 }] },
+        { "ate": 2.1, "texto": "4. Volta à guarda", "destaque": ["maoD"] },
+        { "ate": 2.7, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Socar só com o braço",
+          "explica": "Sem girar o pé e o quadril, o soco sai fraco e curto. Comece sempre pelo pé de trás.",
+          "vista": "lateral",
+          "duracao": 2.7,
+          "quadros": [
+            { "t": 0, "pose": "guarda" },
+            { "t": 0.5, "pose": "guarda" },
+            { "t": 1.1, "peD": "guarda", "quadril": "guarda", "tronco": { "giro": -24, "frente": 6 }, "bracoD": { "x": -0.03, "y": -0.07, "z": 0.45, "cotovelo": 30, "punho": 85, "ombro": 0.03 } },
+            { "t": 1.4, "peD": "guarda", "quadril": "guarda", "tronco": { "giro": -24, "frente": 6 }, "bracoD": { "x": -0.03, "y": -0.07, "z": 0.45, "cotovelo": 30, "punho": 85, "ombro": 0.03 } },
+            { "t": 2.0, "pose": "guarda" },
+            { "t": 2.7, "pose": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 2.7, "texto": "Pé e quadril ficaram parados: só o braço foi", "destaque": ["peD", "pontaD", "quadril"], "verPes": true }
+          ]
+        },
+        {
+          "nome": "Inclinar o tronco para a frente",
+          "explica": "Se a cabeça passa do joelho da frente, você perde o equilíbrio e entrega o rosto. Gire no lugar, com o tronco em pé.",
+          "vista": "lateral",
+          "duracao": 2.7,
+          "quadros": [
+            { "t": 0, "tronco": "guarda", "quadril": "guarda", "cabeca": "guarda" },
+            { "t": 0.5, "tronco": "guarda", "quadril": "guarda", "cabeca": "guarda" },
+            { "t": 1.15, "tronco": { "giro": 32, "frente": 36 }, "quadril": { "x": 0.04, "y": 0.87, "z": 0.09, "giro": 12, "frente": 12 }, "cabeca": { "frente": 26 } },
+            { "t": 1.45, "tronco": { "giro": 32, "frente": 36 }, "quadril": { "x": 0.04, "y": 0.87, "z": 0.09, "giro": 12, "frente": 12 }, "cabeca": { "frente": 26 } },
+            { "t": 2.15, "tronco": "guarda", "quadril": "guarda", "cabeca": "guarda" },
+            { "t": 2.7, "tronco": "guarda", "quadril": "guarda", "cabeca": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.6, "texto": "Na guarda", "destaque": [] },
+            { "ate": 2.7, "texto": "O tronco caiu para a frente, por cima do joelho", "destaque": ["tronco", "cabeca"] }
+          ]
+        },
+        {
+          "nome": "Travar o cotovelo",
+          "explica": "Esticar o braço até o fim machuca a articulação, ainda mais socando o ar. Pare com o cotovelo um pouco dobrado.",
+          "vista": "lateral",
+          "duracao": 2.9,
+          "quadros": [
+            { "t": 0, "bracoD": "guarda" },
+            { "t": 0.7, "bracoD": "guarda" },
+            { "t": 1.15, "bracoD": { "x": 0.01, "y": -0.07, "z": 0.8, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+            { "t": 1.5, "bracoD": { "x": 0.01, "y": -0.07, "z": 0.8, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+            { "t": 2.1, "bracoD": "guarda" },
+            { "t": 2.9, "bracoD": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.95, "texto": "O soco sai certo", "destaque": [] },
+            { "ate": 1.6, "texto": "Cotovelo travado, esticado até o fim", "destaque": ["cotoveloD", "bracoD"] },
+            { "ate": 2.9, "texto": "O tranco vai todo para a articulação", "destaque": ["cotoveloD", "bracoD"] }
+          ]
+        }
+      ]
+    },
+    "bloqueio": {
+      "nome": "Bloqueio",
+      "vista": "frente",
+      "duracao": 4.1,
+      "fantasma": null,
+      "camera": { "frente": { "dist": 2.7, "alvoY": 1.12 } },
+      "golpe": [
+        { "origem": [0.75, 1.42, 1.1], "quadros": [{ "t": 0.5499999999999999, "x": 0.62, "y": 1.5, "z": 0.62 }, { "t": 0.95, "x": 0.262, "y": 1.51, "z": 0.19 }, { "t": 1.0699999999999998, "x": 0.255, "y": 1.51, "z": 0.185 }, { "t": 1.5, "x": 0.62, "y": 1.5, "z": 0.62 }] },
+        { "origem": [-0.75, 1.42, 1.1], "quadros": [{ "t": 2.35, "x": -0.62, "y": 1.5, "z": 0.62 }, { "t": 2.75, "x": -0.262, "y": 1.51, "z": 0.19 }, { "t": 2.87, "x": -0.255, "y": 1.51, "z": 0.185 }, { "t": 3.3, "x": -0.62, "y": 1.5, "z": 0.62 }] }
+      ],
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.75, "bracoE": { "x": 0.12, "y": -0.035, "z": 0.102, "cotovelo": 16, "punho": 0, "ombro": 0.005 }, "tronco": { "giro": -16, "frente": 9, "lado": 4 }, "cabeca": { "frente": 15 } },
+        { "t": 0.95, "bracoE": { "x": 0.12, "y": -0.035, "z": 0.102, "cotovelo": 16, "punho": 0, "ombro": 0.005 }, "tronco": { "lado": 4 }, "quadril": { "x": 0 } },
+        { "t": 1.07, "tronco": { "lado": 0 }, "quadril": { "x": -0.02 } },
+        { "t": 1.35, "bracoE": { "x": 0.12, "y": -0.035, "z": 0.102, "cotovelo": 16, "punho": 0, "ombro": 0.005 }, "tronco": { "giro": -16, "lado": 3, "frente": 9 }, "quadril": { "x": 0 } },
+        { "t": 1.8, "pose": "guarda" },
+        { "t": 2.2, "pose": "guarda" },
+        { "t": 2.55, "bracoD": { "x": -0.122, "y": -0.03, "z": 0.095, "cotovelo": 6, "punho": 0, "ombro": 0.005 }, "tronco": { "giro": -35, "frente": 9, "lado": -4 }, "cabeca": { "frente": 15 } },
+        { "t": 2.75, "bracoD": { "x": -0.122, "y": -0.03, "z": 0.095, "cotovelo": 6, "punho": 0, "ombro": 0.005 }, "tronco": { "lado": -4 }, "quadril": { "x": 0 } },
+        { "t": 2.87, "tronco": { "lado": 0 }, "quadril": { "x": 0.02 } },
+        { "t": 3.15, "bracoD": { "x": -0.122, "y": -0.03, "z": 0.095, "cotovelo": 6, "punho": 0, "ombro": 0.005 }, "tronco": { "lado": -3, "frente": 9 }, "quadril": { "x": 0 } },
+        { "t": 3.6, "pose": "guarda" },
+        { "t": 4.1, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "1. Comece na guarda", "destaque": [] },
+        { "ate": 0.95, "texto": "2. Luva esquerda encosta firme na cabeça", "destaque": ["maoE"] },
+        { "ate": 1.35, "texto": "3. O cotovelo cobre a costela, olhos abertos", "destaque": ["cotoveloE", "bracoE", "maoE"] },
+        { "ate": 2.2, "texto": "4. Volta à guarda", "destaque": [] },
+        { "ate": 2.75, "texto": "Do outro lado: luva direita na cabeça", "destaque": ["maoD"] },
+        { "ate": 3.15, "texto": "O cotovelo direito cobre a costela", "destaque": ["cotoveloD", "bracoD", "maoD"] },
+        { "ate": 4.1, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Fechar os olhos",
+          "explica": "De olho fechado você não vê o segundo soco. Mantenha os olhos no adversário durante o bloqueio.",
+          "vista": "frente",
+          "duracao": 2.3,
+          "camera": { "frente": { "dist": 1.5, "alvoY": 1.42 } },
+          "quadros": [
+            { "t": 0, "cabeca": "guarda" },
+            { "t": 0.45, "cabeca": "guarda" },
+            { "t": 0.8, "cabeca": { "giro": -12, "frente": 20, "lado": -6, "olhos": 1 } },
+            { "t": 1.6, "cabeca": { "giro": -12, "frente": 20, "lado": -6, "olhos": 1 } },
+            { "t": 2.0, "cabeca": "guarda" },
+            { "t": 2.3, "cabeca": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "O soco vem de lado", "destaque": [] },
+            { "ate": 2.3, "texto": "Os olhos fecharam e o rosto virou", "destaque": ["cabeca"] }
+          ]
+        },
+        {
+          "nome": "Afastar a luva do rosto",
+          "explica": "Se sobra espaço, o soco empurra a sua própria luva contra o rosto. Cole a luva antes de ele chegar.",
+          "vista": "frente",
+          "duracao": 2.3,
+          "golpe": [
+            { "origem": [0.8, 1.42, 1.1], "quadros": [{ "t": 0.45, "x": 0.7, "y": 1.5, "z": 0.65 }, { "t": 0.9, "x": 0.37, "y": 1.51, "z": 0.27 }, { "t": 1.05, "x": 0.2, "y": 1.5, "z": 0.2 }, { "t": 1.6, "x": 0.7, "y": 1.5, "z": 0.65 }] }
+          ],
+          "camera": { "frente": { "dist": 2.2, "alvoY": 1.25 } },
+          "quadros": [
+            { "t": 0, "bracoE": "guarda", "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 0.4, "bracoE": "guarda", "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 0.75, "bracoE": { "x": 0.235, "y": -0.02, "z": 0.16, "cotovelo": 40, "punho": 0, "ombro": 0.005 }, "tronco": { "lado": 0 }, "cabeca": { "lado": 0 } },
+            { "t": 0.9, "bracoE": { "x": 0.235, "y": -0.02, "z": 0.16, "cotovelo": 40 }, "tronco": { "lado": 0 }, "cabeca": { "lado": 0 } },
+            { "t": 1.05, "bracoE": { "x": 0.125, "y": -0.02, "z": 0.09, "cotovelo": 45 }, "tronco": { "lado": -8, "frente": 6 }, "cabeca": { "lado": -14, "frente": 8 } },
+            { "t": 1.4, "bracoE": { "x": 0.14, "y": -0.03, "z": 0.1, "cotovelo": 40 }, "tronco": { "lado": -7 }, "cabeca": { "lado": -10 } },
+            { "t": 2.0, "bracoE": "guarda", "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 2.3, "bracoE": "guarda", "tronco": "guarda", "cabeca": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.4, "texto": "Na guarda", "destaque": [] },
+            { "ate": 0.9, "texto": "A luva ficou longe da cabeça", "destaque": ["maoE"] },
+            { "ate": 2.3, "texto": "O soco empurra a luva contra o rosto", "destaque": ["maoE", "cabeca"] }
+          ]
+        }
+      ]
+    },
+    "gancho": {
+      "nome": "Gancho de esquerda",
+      "vista": "cima",
+      "duracao": 2.5,
+      "fantasma": "guarda",
+      "caminho": { "mao": "maoE", "de": 0.62, "ate": 1.08 },
+      "camera": { "cima": { "dist": 3.4, "alvoY": 0.4 } },
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.5, "quadril": "guarda" },
+        { "t": 0.56, "tronco": "guarda" },
+        { "t": 0.62, "bracoE": "guarda" },
+        { "t": 0.8, "bracoE": { "x": 0.27, "y": -0.085, "z": 0.23, "cotovelo": 78, "punho": 0, "ombro": 0.02 } },
+        { "t": 0.85, "peE": { "giro": -72, "calcanhar": 26 } },
+        { "t": 0.95, "bracoE": { "x": 0.15, "y": -0.08, "z": 0.46, "cotovelo": 94 } },
+        { "t": 1.08, "peE": { "giro": -72, "calcanhar": 26 }, "quadril": { "x": -0.015, "y": 0.89, "z": -0.03, "giro": -66 }, "tronco": { "giro": -68, "frente": 5 }, "bracoE": { "x": -0.12, "y": -0.08, "z": 0.51, "cotovelo": 104, "punho": 0, "ombro": 0.03 } },
+        { "t": 1.25, "peE": { "giro": -72, "calcanhar": 26 }, "quadril": { "x": -0.015, "y": 0.89, "z": -0.03, "giro": -66 }, "tronco": { "giro": -68, "frente": 5 }, "bracoE": { "x": -0.12, "y": -0.08, "z": 0.51, "cotovelo": 104, "punho": 0, "ombro": 0.03 } },
+        { "t": 1.8, "bracoE": "guarda" },
+        { "t": 1.95, "pose": "guarda" },
+        { "t": 2.5, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "Comece na guarda", "destaque": [] },
+        { "ate": 0.7, "texto": "1. Pé da frente gira: calcanhar para fora", "destaque": ["peE", "pontaE"], "verPes": true, "setas": [{ "em": "peE", "de": 165, "ate": 98, "raio": 0.25 }] },
+        { "ate": 0.92, "texto": "2. Quadril e tronco giram junto com o pé", "destaque": ["quadril", "tronco", "pernaE"], "setas": [{ "em": "quadril", "de": 85, "ate": 5, "raio": 0.27 }] },
+        { "ate": 1.25, "texto": "3. Braço em L passa na altura do queixo", "destaque": ["maoE", "bracoE", "cotoveloE", "ombroE"] },
+        { "ate": 1.95, "texto": "4. Volta à guarda", "destaque": ["maoE"] },
+        { "ate": 2.5, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Braço aberto demais (soco em arco largo)",
+          "explica": "O braço esticado demora e o adversário vê o soco chegar. Mantenha o cotovelo dobrado em L e deixe o corpo girar.",
+          "vista": "cima",
+          "duracao": 2.7,
+          "caminho": { "mao": "maoE", "de": 0.5, "ate": 1.4 },
+          "quadros": [
+            { "t": 0, "bracoE": "guarda" },
+            { "t": 0.5, "bracoE": "guarda" },
+            { "t": 0.85, "bracoE": { "x": 0.5, "y": -0.1, "z": 0.22, "cotovelo": 80, "punho": 0, "ombro": 0 } },
+            { "t": 1.1, "bracoE": { "x": 0.3, "y": -0.07, "z": 0.52, "cotovelo": 80, "punho": 0, "ombro": 0.02 } },
+            { "t": 1.35, "bracoE": { "x": -0.2, "y": -0.07, "z": 0.56, "cotovelo": 80, "punho": 0, "ombro": 0.02 } },
+            { "t": 1.5, "bracoE": { "x": -0.24, "y": -0.09, "z": 0.52, "cotovelo": 80, "punho": 0, "ombro": 0.02 } },
+            { "t": 2.2, "bracoE": "guarda" },
+            { "t": 2.7, "bracoE": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 1.35, "texto": "O braço abriu e faz um arco largo", "destaque": ["maoE", "bracoE", "cotoveloE"] },
+            { "ate": 2.7, "texto": "O soco passa do alvo e o rosto fica aberto", "destaque": ["maoE", "bracoE", "cotoveloE"] }
+          ]
+        },
+        {
+          "nome": "Não girar o pé",
+          "explica": "Com o pé parado, o quadril não gira e o soco fica só no braço. O calcanhar da frente vai para fora junto com o soco.",
+          "vista": "cima",
+          "duracao": 2.5,
+          "quadros": [
+            { "t": 0, "peE": "guarda", "quadril": "guarda", "tronco": "guarda", "bracoE": "guarda" },
+            { "t": 0.6, "peE": "guarda", "quadril": "guarda", "tronco": "guarda", "bracoE": "guarda" },
+            { "t": 1.08, "peE": "guarda", "quadril": "guarda", "tronco": { "giro": -48 }, "bracoE": { "x": 0.0, "y": -0.075, "z": 0.4, "cotovelo": 84, "punho": 0, "ombro": 0.02 } },
+            { "t": 1.25, "peE": "guarda", "quadril": "guarda", "tronco": { "giro": -48 }, "bracoE": { "x": 0.0, "y": -0.075, "z": 0.4, "cotovelo": 84, "punho": 0, "ombro": 0.02 } },
+            { "t": 1.95, "peE": "guarda", "quadril": "guarda", "tronco": "guarda", "bracoE": "guarda" },
+            { "t": 2.5, "peE": "guarda", "quadril": "guarda", "tronco": "guarda", "bracoE": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.6, "texto": "Na guarda", "destaque": [] },
+            { "ate": 2.5, "texto": "O pé da frente ficou parado", "destaque": ["peE", "pontaE"], "verPes": true }
+          ]
+        }
+      ]
+    },
+    "esquiva": {
+      "nome": "Esquiva",
+      "vista": "frente",
+      "duracao": 3.9,
+      "fantasma": "guarda",
+      "camera": { "frente": { "dist": 3.0, "alvoY": 1.0 } },
+      "golpe": [
+        { "origem": [0, 1.42, 1.5], "quadros": [{ "t": 0.58, "x": 0.0, "y": 1.46, "z": 1.05 }, { "t": 0.98, "x": 0, "y": 1.53, "z": 0.12 }, { "t": 1.08, "x": 0, "y": 1.53, "z": 0.0 }, { "t": 1.48, "x": 0.0, "y": 1.46, "z": 1.05 }] },
+        { "origem": [0, 1.42, 1.5], "quadros": [{ "t": 2.2800000000000002, "x": 0.0, "y": 1.46, "z": 1.05 }, { "t": 2.68, "x": 0, "y": 1.53, "z": 0.12 }, { "t": 2.7800000000000002, "x": 0, "y": 1.53, "z": 0.0 }, { "t": 3.18, "x": 0.0, "y": 1.46, "z": 1.05 }] }
+      ],
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.6, "quadril": { "x": 0, "y": 0.865 }, "tronco": { "lado": 0 }, "cabeca": { "lado": 0 } },
+        { "t": 0.9, "quadril": { "x": -0.055, "y": 0.855, "giro": -42 }, "tronco": { "giro": -48, "frente": 9, "lado": -15 }, "cabeca": { "lado": -5, "frente": 12, "giro": 0 } },
+        { "t": 1.2, "quadril": { "x": -0.055, "y": 0.855, "giro": -42 }, "tronco": { "giro": -48, "frente": 9, "lado": -15 }, "cabeca": { "lado": -5, "frente": 12, "giro": 0 } },
+        { "t": 1.7, "pose": "guarda" },
+        { "t": 2.1, "pose": "guarda" },
+        { "t": 2.3, "quadril": { "x": 0, "y": 0.865 }, "tronco": { "lado": 0 }, "cabeca": { "lado": 0 } },
+        { "t": 2.6, "quadril": { "x": 0.055, "y": 0.855, "giro": -28 }, "tronco": { "giro": -22, "frente": 9, "lado": 15 }, "cabeca": { "lado": 5, "frente": 12, "giro": 0 } },
+        { "t": 2.9, "quadril": { "x": 0.055, "y": 0.855, "giro": -28 }, "tronco": { "giro": -22, "frente": 9, "lado": 15 }, "cabeca": { "lado": 5, "frente": 12, "giro": 0 } },
+        { "t": 3.4, "pose": "guarda" },
+        { "t": 3.9, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "1. Comece na guarda", "destaque": [] },
+        { "ate": 0.65, "texto": "2. Joelhos dobram um pouco", "destaque": ["pernaE", "pernaD"] },
+        { "ate": 1.2, "texto": "3. A cabeça sai uma palma para a direita", "destaque": ["cabeca", "tronco"] },
+        { "ate": 2.1, "texto": "4. Volta à guarda", "destaque": [] },
+        { "ate": 2.35, "texto": "Para a esquerda: joelhos dobram", "destaque": ["pernaE", "pernaD"] },
+        { "ate": 2.9, "texto": "A cabeça sai uma palma para a esquerda", "destaque": ["cabeca", "tronco"] },
+        { "ate": 3.9, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Abaixar demais",
+          "explica": "Descer muito cansa e deixa você sem resposta. A cabeça só precisa sair da linha do soco.",
+          "vista": "frente",
+          "duracao": 2.4,
+          "quadros": [
+            { "t": 0, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" },
+            { "t": 0.4, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" },
+            { "t": 0.95, "quadril": { "x": -0.08, "y": 0.6, "z": -0.03, "giro": -38 }, "tronco": { "giro": -45, "frente": 30, "lado": -16 }, "cabeca": { "frente": 10 }, "peD": { "calcanhar": 28 } },
+            { "t": 1.4, "quadril": { "x": -0.08, "y": 0.6, "z": -0.03, "giro": -38 }, "tronco": { "giro": -45, "frente": 30, "lado": -16 }, "cabeca": { "frente": 10 }, "peD": { "calcanhar": 28 } },
+            { "t": 2.0, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" },
+            { "t": 2.4, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 2.4, "texto": "Desceu demais para fugir de um soco reto", "destaque": ["pernaE", "pernaD", "tronco"] }
+          ]
+        },
+        {
+          "nome": "Olhar para o chão",
+          "explica": "Quem olha para o chão não vê o próximo soco. Mova a cabeça e mantenha os olhos no adversário.",
+          "vista": "lateral",
+          "duracao": 2.4,
+          "quadros": [
+            { "t": 0, "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 0.4, "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 0.9, "tronco": { "giro": -46, "frente": 24, "lado": -13 }, "cabeca": { "frente": 58, "lado": -4 } },
+            { "t": 1.4, "tronco": { "giro": -46, "frente": 24, "lado": -13 }, "cabeca": { "frente": 58, "lado": -4 } },
+            { "t": 1.95, "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 2.4, "tronco": "guarda", "cabeca": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 2.4, "texto": "Os olhos foram para o chão", "destaque": ["cabeca"] }
+          ]
+        },
+        {
+          "nome": "Mexer só o pescoço",
+          "explica": "O pescoço sozinho quase não tira a cabeça da linha. Leve o tronco junto, com os joelhos dobrados.",
+          "vista": "frente",
+          "duracao": 2.4,
+          "golpe": [
+            { "origem": [0, 1.42, 1.5], "quadros": [{ "t": 0.58, "x": 0, "y": 1.46, "z": 1.05 }, { "t": 0.98, "x": -0.03, "y": 1.52, "z": 0.245 }, { "t": 1.1, "x": -0.03, "y": 1.53, "z": 0.2 }, { "t": 1.6, "x": 0, "y": 1.46, "z": 1.05 }] }
+          ],
+          "quadros": [
+            { "t": 0, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 0.5, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 0.9, "quadril": "guarda", "tronco": "guarda", "cabeca": { "lado": -30 } },
+            { "t": 0.98, "cabeca": { "lado": -30, "frente": 13 } },
+            { "t": 1.1, "tronco": { "frente": -3 }, "cabeca": { "lado": -30, "frente": -10 } },
+            { "t": 1.4, "quadril": "guarda", "tronco": { "frente": -2 }, "cabeca": { "lado": -26, "frente": -6 } },
+            { "t": 2.0, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda" },
+            { "t": 2.4, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 0.98, "texto": "Só o pescoço se mexeu", "destaque": ["cabeca"] },
+            { "ate": 2.4, "texto": "A cabeça continuou na linha e o soco pegou", "destaque": ["cabeca", "tronco"] }
+          ]
+        }
+      ]
+    },
+    "aparar": {
+      "nome": "Aparar",
+      "vista": "frente",
+      "duracao": 2.2,
+      "fantasma": "guarda",
+      "camera": { "frente": { "dist": 2.7, "alvoY": 1.12 }, "cima": { "dist": 3.4, "alvoY": 0.4 } },
+      "golpe": [
+        { "origem": [-0.18, 1.42, 1.5], "quadros": [{ "t": 0.4, "x": -0.16, "y": 1.46, "z": 1.05 }, { "t": 0.8, "x": -0.045, "y": 1.5, "z": 0.47 }, { "t": 0.95, "x": 0.13, "y": 1.5, "z": 0.4 }, { "t": 1.05, "x": 0.17, "y": 1.5, "z": 0.4 }, { "t": 1.5, "x": -0.1, "y": 1.46, "z": 1.05 }] }
+      ],
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.5, "pose": "guarda" },
+        { "t": 0.62, "bracoD": "guarda" },
+        { "t": 0.8, "bracoD": { "x": -0.045, "y": -0.055, "z": 0.235, "cotovelo": 14, "punho": 25, "ombro": 0.02 } },
+        { "t": 0.95, "bracoD": { "x": 0.035, "y": -0.055, "z": 0.235, "cotovelo": 14, "punho": 25, "ombro": 0.02 }, "tronco": { "giro": -31 } },
+        { "t": 1.02, "bracoD": { "x": 0.035, "y": -0.055, "z": 0.235, "cotovelo": 14, "punho": 25, "ombro": 0.02 }, "tronco": { "giro": -31 } },
+        { "t": 1.4, "pose": "guarda" },
+        { "t": 2.2, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.6, "texto": "1. Na guarda, o jab vem chegando", "destaque": [] },
+        { "ate": 1.02, "texto": "2. Toque curto para o lado com a mão de trás", "destaque": ["maoD"] },
+        { "ate": 1.4, "texto": "3. A mão volta logo ao rosto", "destaque": ["maoD", "bracoD"] },
+        { "ate": 2.2, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Estender o braço para pegar o soco",
+          "explica": "Quando a mão vai buscar o soco longe, o seu rosto fica aberto. Espere o jab chegar perto e só desvie.",
+          "vista": "lateral",
+          "duracao": 2.4,
+          "golpe": [
+            { "origem": [-0.18, 1.42, 1.7], "quadros": [{ "t": 0.4, "x": -0.16, "y": 1.46, "z": 1.2 }, { "t": 0.85, "x": -0.03, "y": 1.5, "z": 0.87 }, { "t": 1.0, "x": 0.14, "y": 1.5, "z": 0.84 }, { "t": 1.5, "x": -0.1, "y": 1.46, "z": 1.2 }] }
+          ],
+          "caminho": { "mao": "maoD", "de": 0.4, "ate": 0.85 },
+          "quadros": [
+            { "t": 0, "bracoD": "guarda", "tronco": "guarda" },
+            { "t": 0.4, "bracoD": "guarda", "tronco": "guarda" },
+            { "t": 0.85, "bracoD": { "x": 0.02, "y": -0.03, "z": 0.6, "cotovelo": 25, "punho": 30, "ombro": 0.04 }, "tronco": { "giro": -5, "frente": 12 } },
+            { "t": 1.25, "bracoD": { "x": 0.02, "y": -0.03, "z": 0.6, "cotovelo": 25, "punho": 30, "ombro": 0.04 }, "tronco": { "giro": -5, "frente": 12 } },
+            { "t": 1.9, "bracoD": "guarda", "tronco": "guarda" },
+            { "t": 2.4, "bracoD": "guarda", "tronco": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "O jab vem chegando", "destaque": [] },
+            { "ate": 2.4, "texto": "O braço esticou e o rosto ficou aberto", "destaque": ["maoD", "bracoD", "cotoveloD"] }
+          ]
+        }
+      ]
+    },
+    "uppercut": {
+      "nome": "Uppercut",
+      "vista": "lateral",
+      "duracao": 2.6,
+      "fantasma": "guarda",
+      "caminho": { "mao": "maoD", "de": 0.85, "ate": 1.2 },
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.85, "quadril": { "x": -0.02, "y": 0.79, "z": -0.02, "giro": -40 }, "tronco": { "giro": -42, "frente": 9 }, "bracoD": "guarda", "peD": { "giro": -45, "calcanhar": 12 } },
+        { "t": 0.98, "bracoD": { "x": -0.075, "y": -0.13, "z": 0.22, "cotovelo": 6, "punho": -55, "ombro": 0.01 }, "tronco": { "giro": -30 } },
+        { "t": 1.2, "peD": { "giro": -10, "calcanhar": 34 }, "quadril": { "x": 0.03, "y": 0.91, "z": 0.05, "giro": 8 }, "tronco": { "giro": 26, "frente": 2 }, "bracoD": { "x": 0.0, "y": 0.0, "z": 0.4, "cotovelo": 8, "punho": -90, "ombro": 0.04 } },
+        { "t": 1.38, "peD": { "giro": -10, "calcanhar": 34 }, "quadril": { "x": 0.03, "y": 0.91, "z": 0.05, "giro": 8 }, "tronco": { "giro": 26, "frente": 2 }, "bracoD": { "x": 0.0, "y": 0.0, "z": 0.4, "cotovelo": 8, "punho": -90, "ombro": 0.04 } },
+        { "t": 1.9, "bracoD": "guarda" },
+        { "t": 2.0, "pose": "guarda" },
+        { "t": 2.6, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "Comece na guarda", "destaque": [] },
+        { "ate": 0.88, "texto": "1. Joelhos dobram, a mão continua no rosto", "destaque": ["pernaE", "pernaD"] },
+        { "ate": 1.05, "texto": "2. Pernas e quadril sobem", "destaque": ["pernaE", "pernaD", "quadril"], "setas": [{ "em": "quadril", "de": 215, "ate": 300, "raio": 0.27 }] },
+        { "ate": 1.38, "texto": "3. O punho sobe, palma virada para você", "destaque": ["maoD", "bracoD", "cotoveloD"] },
+        { "ate": 2.0, "texto": "4. Volta à guarda", "destaque": ["maoD"] },
+        { "ate": 2.6, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Baixar a mão antes de socar (avisar o golpe)",
+          "explica": "A mão que desce até a cintura avisa o soco e abre o rosto. Quem desce é o corpo, com os joelhos; a mão fica no alto.",
+          "vista": "lateral",
+          "duracao": 2.9,
+          "caminho": { "mao": "maoD", "de": 0.4, "ate": 1.45 },
+          "quadros": [
+            { "t": 0, "bracoD": "guarda", "quadril": "guarda", "tronco": "guarda", "peD": "guarda" },
+            { "t": 0.4, "bracoD": "guarda", "quadril": "guarda", "tronco": "guarda", "peD": "guarda" },
+            { "t": 0.9, "bracoD": { "x": -0.2, "y": -0.52, "z": 0.1, "cotovelo": 60, "punho": -60, "ombro": 0 }, "quadril": { "y": 0.89, "giro": -40 }, "tronco": { "giro": -45 }, "peD": "guarda" },
+            { "t": 1.05, "bracoD": { "x": -0.2, "y": -0.52, "z": 0.1, "cotovelo": 60, "punho": -60, "ombro": 0 }, "quadril": { "y": 0.89, "giro": -40 }, "tronco": { "giro": -45 } },
+            { "t": 1.45, "bracoD": { "x": 0.0, "y": 0.0, "z": 0.4, "cotovelo": 8, "punho": -90, "ombro": 0.04 }, "quadril": { "y": 0.897, "giro": -20 }, "tronco": { "giro": 5 }, "peD": { "giro": -35, "calcanhar": 12 } },
+            { "t": 1.6, "bracoD": { "x": 0.0, "y": 0.0, "z": 0.4, "cotovelo": 8, "punho": -90, "ombro": 0.04 }, "quadril": { "y": 0.897, "giro": -20 }, "tronco": { "giro": 5 }, "peD": { "giro": -35, "calcanhar": 12 } },
+            { "t": 2.3, "bracoD": "guarda", "quadril": "guarda", "tronco": "guarda", "peD": "guarda" },
+            { "t": 2.9, "bracoD": "guarda", "quadril": "guarda", "tronco": "guarda", "peD": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.4, "texto": "Na guarda", "destaque": [] },
+            { "ate": 1.15, "texto": "A mão desceu até a cintura: avisou o soco", "destaque": ["maoD", "bracoD"] },
+            { "ate": 2.9, "texto": "O soco sai sem as pernas e fácil de ver", "destaque": ["maoD", "bracoD"] }
+          ]
+        }
+      ]
+    },
+    "pendulo": {
+      "nome": "Pêndulo",
+      "vista": "frente",
+      "duracao": 3.0,
+      "fantasma": "guarda",
+      "caminho": { "mao": "cabeca", "de": 0.4, "ate": 1.75 },
+      "camera": { "frente": { "dist": 3.2, "alvoY": 0.95 } },
+      "golpe": [
+        { "origem": [-0.45, 1.5, 1.3], "quadros": [{ "t": 0.7000000000000001, "x": -0.62, "y": 1.5, "z": 0.62 }, { "t": 1.1, "x": -0.02, "y": 1.575, "z": 0.16 }, { "t": 1.25, "x": 0.25, "y": 1.57, "z": 0.26 }, { "t": 1.7000000000000002, "x": -0.5, "y": 1.48, "z": 0.75 }] }
+      ],
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.8, "quadril": { "x": 0.055, "y": 0.8, "z": -0.02 }, "tronco": { "lado": 3, "frente": 6 }, "cabeca": { "frente": 9 } },
+        { "t": 1.1, "quadril": { "x": 0.0, "y": 0.69, "z": -0.02 }, "tronco": { "lado": 0, "frente": 15 }, "cabeca": { "frente": 9 } },
+        { "t": 1.1, "peD": { "calcanhar": 24 } },
+        { "t": 1.4, "quadril": { "x": -0.07, "y": 0.77, "z": -0.02 }, "tronco": { "lado": -7, "frente": 11 }, "cabeca": { "frente": 9 } },
+        { "t": 1.75, "quadril": { "x": -0.08, "y": 0.875, "z": -0.02 }, "tronco": { "lado": -13, "frente": 7 }, "cabeca": { "frente": 9 } },
+        { "t": 1.95, "quadril": { "x": -0.08, "y": 0.88, "z": -0.02 }, "tronco": { "lado": -13, "frente": 7 }, "cabeca": { "frente": 11 }, "peD": { "calcanhar": 8 } },
+        { "t": 2.5, "pose": "guarda" },
+        { "t": 3.0, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "1. Comece na guarda", "destaque": [] },
+        { "ate": 0.9, "texto": "2. Os joelhos dobram e o corpo desce", "destaque": ["pernaE", "pernaD"] },
+        { "ate": 1.35, "texto": "3. A cabeça passa por baixo, em U", "destaque": ["cabeca", "pernaE", "pernaD"] },
+        { "ate": 1.95, "texto": "4. Sobe do outro lado com as pernas", "destaque": ["pernaE", "pernaD"] },
+        { "ate": 3.0, "texto": "De volta à guarda", "destaque": [] }
+      ],
+      "erros": [
+        {
+          "nome": "Curvar só a coluna",
+          "explica": "Dobrar as costas tira o seu equilíbrio e entrega a nuca. Desça com os joelhos e mantenha as costas retas.",
+          "vista": "lateral",
+          "duracao": 3.0,
+          "quadros": [
+            { "t": 0, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" },
+            { "t": 0.4, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" },
+            { "t": 1.05, "quadril": { "x": 0.0, "y": 0.88, "z": -0.1, "frente": 22 }, "tronco": { "frente": 68, "lado": 0 }, "cabeca": { "frente": 50 }, "peD": "guarda" },
+            { "t": 1.45, "quadril": { "x": -0.03, "y": 0.88, "z": -0.1, "frente": 22 }, "tronco": { "frente": 68, "lado": -8 }, "cabeca": { "frente": 50 }, "peD": "guarda" },
+            { "t": 2.1, "quadril": { "x": -0.05, "y": 0.895, "z": -0.01, "frente": 0 }, "tronco": { "frente": 8, "lado": -8 }, "cabeca": { "frente": 14 }, "peD": "guarda" },
+            { "t": 2.6, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" },
+            { "t": 3.0, "quadril": "guarda", "tronco": "guarda", "cabeca": "guarda", "peD": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 1.7, "texto": "As costas dobraram e as pernas ficaram altas", "destaque": ["tronco"] },
+            { "ate": 3.0, "texto": "Ele perde o equilíbrio e demora a subir", "destaque": ["tronco"] }
+          ]
+        },
+        {
+          "nome": "Perder o olhar no oponente",
+          "explica": "Mesmo embaixo, os olhos continuam no adversário. Levante o olhar, não o queixo.",
+          "vista": "lateral",
+          "duracao": 3.0,
+          "quadros": [
+            { "t": 0, "cabeca": "guarda" },
+            { "t": 0.45, "cabeca": "guarda" },
+            { "t": 0.95, "cabeca": { "frente": 55 } },
+            { "t": 1.6, "cabeca": { "frente": 55 } },
+            { "t": 2.3, "cabeca": "guarda" },
+            { "t": 3.0, "cabeca": "guarda" }
+          ],
+          "etapas": [
+            { "ate": 0.5, "texto": "Na guarda", "destaque": [] },
+            { "ate": 2.0, "texto": "Desceu olhando para o chão", "destaque": ["cabeca"] },
+            { "ate": 3.0, "texto": "Não viu o que veio depois", "destaque": ["cabeca"] }
+          ]
+        }
+      ]
+    },
+    "sair": {
+      "nome": "Sair pelo lado",
+      "vista": "cima",
+      "duracao": 4.0,
+      "fantasma": "guarda",
+      "oponente": { "z": 1.17 },
+      "camera": { "cima": { "dist": 4.3, "alvoY": 0.3, "alvoZ": 0.55 }, "lateral": { "dist": 3.9, "alvoZ": 0.5 }, "costas": { "dist": 3.9, "alvoZ": 0.4 } },
+      "quadros": [
+        { "t": 0, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+        { "t": 0.25, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+        { "t": 0.4, "quadril": { "giro": -35 } },
+        { "t": 0.5, "tronco": { "giro": -35, "frente": 6 } },
+        { "t": 0.63, "bracoD": "guarda" },
+        { "t": 0.65, "peD": { "giro": -8, "calcanhar": 32 } },
+        { "t": 0.8, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 } },
+        { "t": 0.85, "bracoD": { "punho": 12, "cotovelo": 16 } },
+        { "t": 0.97, "tronco": { "giro": 36, "frente": 8 } },
+        { "t": 1.05, "peD": { "giro": -8, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 }, "tronco": { "giro": 36, "frente": 8 }, "bracoD": { "x": 0.01, "y": -0.06, "z": 0.703, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+        { "t": 1.25, "peD": { "giro": -8, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 }, "tronco": { "giro": 36, "frente": 8 }, "bracoD": { "x": 0.01, "y": -0.06, "z": 0.703, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+        { "t": 1.85, "bracoD": "guarda" },
+        { "t": 1.95, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+        { "t": 2.12, "peE": { "alto": 0.035 } },
+        { "t": 2.25, "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+        { "t": 2.3, "peE": { "x": 0.43000000000000005, "alto": 0, "giro": -12 }, "quadril": { "x": 0.13, "y": 0.855 }, "peD": { "x": -0.17, "z": -0.22, "alto": 0, "calcanhar": 14 } },
+        { "t": 2.55, "peD": { "alto": 0.02 } },
+        { "t": 2.9, "peD": { "x": 0.09, "z": -0.22, "alto": 0, "calcanhar": 6 }, "quadril": { "x": 0.26, "y": 0.897 } },
+        { "t": 2.95, "corpo": { "giro": -36, "px": 0.43000000000000005, "pz": 0.22 } },
+        { "t": 3.0, "pose": "guarda", "quadril": { "x": 0.26 }, "peE": { "x": 0.43000000000000005 }, "peD": { "x": 0.09 }, "corpo": { "giro": -36, "px": 0.43000000000000005, "pz": 0.22 } },
+        { "t": 4.0, "pose": "guarda", "quadril": { "x": 0.26 }, "peE": { "x": 0.43000000000000005 }, "peD": { "x": 0.09 }, "corpo": { "giro": -36, "px": 0.43000000000000005, "pz": 0.22 } }
+      ],
+      "etapas": [
+        { "ate": 0.25, "texto": "Na guarda, de frente para o oponente", "destaque": [], "marcas": ["fita"] },
+        { "ate": 1.95, "texto": "1. Termine a combinação (aqui, o direto)", "destaque": ["maoD", "bracoD"], "marcas": ["fita"] },
+        { "ate": 2.3, "texto": "2. O pé da frente dá um passo para o lado", "destaque": ["peE", "pontaE"], "verPes": true, "marcas": ["fita"], "setas": [{ "reta": [0.17, 0.42, 0.45, 0.42] }] },
+        { "ate": 2.95, "texto": "3. Gire sobre o pé da frente; o de trás acompanha", "destaque": ["peD", "pontaD", "peE", "pontaE"], "verPes": true, "marcas": ["fita"], "setas": [{ "em": "peE", "de": 228, "ate": 165, "raio": 0.62 }] },
+        { "ate": 4.0, "texto": "4. Base nova, fora da linha dele", "destaque": ["peE", "peD"], "verPes": false, "marcas": ["fita"] }
+      ],
+      "erros": [
+        {
+          "nome": "Ficar parado na frente após socar",
+          "explica": "Quem fica na linha depois de socar leva o troco. Assim que a mão voltar, saia para o lado.",
+          "vista": "lateral",
+          "duracao": 4.0,
+          "golpe": [
+            { "origem": [0.05, 1.42, 1.3], "quadros": [{ "t": 2.3, "x": 0.05, "y": 1.48, "z": 0.92 }, { "t": 2.7, "x": 0.0, "y": 1.53, "z": 0.23 }, { "t": 2.8, "x": 0.0, "y": 1.54, "z": 0.2 }, { "t": 3.3, "x": 0.05, "y": 1.48, "z": 0.92 }] }
+          ],
+          "quadros": [
+            { "t": 0, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+            { "t": 0.25, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+            { "t": 0.4, "quadril": { "giro": -35 } },
+            { "t": 0.5, "tronco": { "giro": -35, "frente": 6 } },
+            { "t": 0.63, "bracoD": "guarda" },
+            { "t": 0.65, "peD": { "giro": -8, "calcanhar": 32 } },
+            { "t": 0.8, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 } },
+            { "t": 0.85, "bracoD": { "punho": 12, "cotovelo": 16 } },
+            { "t": 0.97, "tronco": { "giro": 36, "frente": 8 } },
+            { "t": 1.05, "peD": { "giro": -8, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 }, "tronco": { "giro": 36, "frente": 8 }, "bracoD": { "x": 0.01, "y": -0.06, "z": 0.703, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+            { "t": 1.25, "peD": { "giro": -8, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.895, "z": 0.05, "giro": 14 }, "tronco": { "giro": 36, "frente": 8 }, "bracoD": { "x": 0.01, "y": -0.06, "z": 0.703, "cotovelo": 22, "punho": 88, "ombro": 0.055 } },
+            { "t": 1.85, "bracoD": "guarda" },
+            { "t": 1.95, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+            { "t": 2.6, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } },
+            { "t": 2.75, "cabeca": { "frente": -14 }, "tronco": { "frente": -8 }, "quadril": { "z": -0.04 } },
+            { "t": 3.2, "cabeca": { "frente": -8 }, "tronco": { "frente": -5 }, "quadril": { "z": -0.04 } },
+            { "t": 4.0, "pose": "guarda", "corpo": { "giro": 0, "px": 0.43000000000000005, "pz": 0.22 } }
+          ],
+          "etapas": [
+            { "ate": 0.25, "texto": "Na guarda", "destaque": [] },
+            { "ate": 1.95, "texto": "O direto sai certo", "destaque": ["maoD", "bracoD"] },
+            { "ate": 2.6, "texto": "Mas ele continua parado na frente", "destaque": ["peE", "peD"], "verPes": true },
+            { "ate": 4.0, "texto": "E o troco chega", "destaque": ["cabeca"] }
+          ]
+        }
+      ]
+    }
+  },
+  "golpes": {
+    "gancho_direita": {
+      "nome": "Gancho de direita",
+      "vista": "cima",
+      "duracao": 2.6,
+      "fantasma": "guarda",
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.5, "quadril": "guarda" },
+        { "t": 0.6, "tronco": "guarda" },
+        { "t": 0.68, "bracoD": "guarda" },
+        { "t": 0.8, "peD": { "giro": -6, "calcanhar": 32 } },
+        { "t": 0.88, "bracoD": { "x": -0.27, "y": -0.085, "z": 0.2, "cotovelo": 78, "punho": 0, "ombro": 0.02 } },
+        { "t": 1.03, "bracoD": { "x": -0.13, "y": -0.08, "z": 0.44, "cotovelo": 94 } },
+        { "t": 1.18, "peD": { "giro": -6, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.893, "z": 0.03, "giro": 18 }, "tronco": { "giro": 40, "frente": 6 }, "bracoD": { "x": 0.11, "y": -0.08, "z": 0.48, "cotovelo": 104, "punho": 0, "ombro": 0.03 } },
+        { "t": 1.35, "peD": { "giro": -6, "calcanhar": 32 }, "quadril": { "x": 0.03, "y": 0.893, "z": 0.03, "giro": 18 }, "tronco": { "giro": 40, "frente": 6 }, "bracoD": { "x": 0.11, "y": -0.08, "z": 0.48, "cotovelo": 104, "punho": 0, "ombro": 0.03 } },
+        { "t": 1.9, "bracoD": "guarda" },
+        { "t": 2.05, "pose": "guarda" },
+        { "t": 2.6, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "Comece na guarda", "destaque": [] },
+        { "ate": 0.75, "texto": "1. Pé de trás gira: calcanhar para fora", "destaque": ["peD", "pontaD"], "verPes": true },
+        { "ate": 1.0, "texto": "2. Quadril e tronco giram", "destaque": ["quadril", "tronco", "pernaD"] },
+        { "ate": 1.35, "texto": "3. Braço em L passa na altura do queixo", "destaque": ["maoD", "bracoD", "cotoveloD", "ombroD"] },
+        { "ate": 2.05, "texto": "4. Volta à guarda", "destaque": ["maoD"] },
+        { "ate": 2.6, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": []
+    },
+    "uppercut_esquerda": {
+      "nome": "Uppercut de esquerda",
+      "vista": "lateral",
+      "duracao": 2.5,
+      "fantasma": "guarda",
+      "quadros": [
+        { "t": 0, "pose": "guarda" },
+        { "t": 0.4, "pose": "guarda" },
+        { "t": 0.8, "quadril": { "x": 0.035, "y": 0.8, "z": 0.0, "giro": -30 }, "tronco": { "giro": -26, "frente": 9, "lado": 4 }, "bracoE": "guarda", "peE": { "giro": -12, "calcanhar": 0 } },
+        { "t": 0.93, "bracoE": { "x": 0.08, "y": -0.13, "z": 0.25, "cotovelo": 6, "punho": -55, "ombro": 0.01 }, "tronco": { "giro": -36 } },
+        { "t": 1.13, "peE": { "giro": -45, "calcanhar": 20 }, "quadril": { "x": 0.0, "y": 0.91, "z": 0.01, "giro": -58 }, "tronco": { "giro": -62, "frente": 2, "lado": 0 }, "bracoE": { "x": 0.0, "y": 0.0, "z": 0.42, "cotovelo": 8, "punho": -90, "ombro": 0.04 } },
+        { "t": 1.3, "peE": { "giro": -45, "calcanhar": 20 }, "quadril": { "x": 0.0, "y": 0.91, "z": 0.01, "giro": -58 }, "tronco": { "giro": -62, "frente": 2, "lado": 0 }, "bracoE": { "x": 0.0, "y": 0.0, "z": 0.42, "cotovelo": 8, "punho": -90, "ombro": 0.04 } },
+        { "t": 1.8, "bracoE": "guarda" },
+        { "t": 1.9, "pose": "guarda" },
+        { "t": 2.5, "pose": "guarda" }
+      ],
+      "etapas": [
+        { "ate": 0.4, "texto": "Comece na guarda", "destaque": [] },
+        { "ate": 0.83, "texto": "1. Joelhos dobram, a mão continua no rosto", "destaque": ["pernaE", "pernaD"] },
+        { "ate": 1.0, "texto": "2. Pernas e quadril sobem", "destaque": ["pernaE", "pernaD", "quadril"] },
+        { "ate": 1.3, "texto": "3. O punho sobe, palma virada para você", "destaque": ["maoE", "bracoE", "cotoveloE"] },
+        { "ate": 1.9, "texto": "4. Volta à guarda", "destaque": ["maoE"] },
+        { "ate": 2.5, "texto": "De novo na guarda", "destaque": [] }
+      ],
+      "erros": []
+    }
+  },
+  "chamadas": {
+    "1": { "mov": "jab", "de": 0.4, "pico": 1.0, "solta": 1.08, "ate": 1.6, "mao": "E", "livre": 1.52 },
+    "2": { "mov": "direto", "de": 0.4, "pico": 1.3, "solta": 1.4, "ate": 2.1, "mao": "D", "livre": 1.92 },
+    "3": { "mov": "gancho", "de": 0.4, "pico": 1.15, "solta": 1.25, "ate": 1.95, "mao": "E", "livre": 1.75 },
+    "4": { "mov": "gancho_direita", "de": 0.4, "pico": 1.27, "solta": 1.35, "ate": 2.05, "mao": "D", "livre": 1.85 },
+    "5": { "mov": "uppercut_esquerda", "de": 0.4, "pico": 1.2, "solta": 1.3, "ate": 1.9, "mao": "E", "livre": 1.75 },
+    "6": { "mov": "uppercut", "de": 0.4, "pico": 1.3, "solta": 1.38, "ate": 2.0, "mao": "D", "livre": 1.85 },
+    "esquiva": { "mov": "esquiva", "de": 0.4, "pico": 1.1, "solta": 1.2, "ate": 1.7, "mao": "", "livre": 1.7 },
+    "aparar": { "mov": "aparar", "de": 0.4, "pico": 1.0, "solta": 1.05, "ate": 1.4, "mao": "D", "livre": 1.36 },
+    "p\u00eandulo": { "mov": "pendulo", "de": 0.4, "pico": 1.1, "solta": 1.95, "ate": 2.5, "mao": "", "livre": 2.5 },
+    "passo atr\u00e1s": { "mov": "passo", "de": 1.6, "pico": 2.45, "solta": 2.45, "ate": 2.45, "mao": "", "livre": 2.45, "fica": true },
+    "sair": { "mov": "sair", "de": 1.95, "pico": 2.95, "solta": 3.0, "ate": 3.0, "mao": "", "livre": 3.0, "fica": true },
+    "bloqueio esquerda": { "mov": "bloqueio", "de": 0.4, "pico": 0.95, "solta": 1.35, "ate": 1.8, "mao": "E", "livre": 1.8 },
+    "bloqueio direita": { "mov": "bloqueio", "de": 2.2, "pico": 2.75, "solta": 3.15, "ate": 3.6, "mao": "D", "livre": 3.6 },
+    "jab": { "mov": "aparar", "de": 0.4, "pico": 1.0, "solta": 1.05, "ate": 1.4, "mao": "D", "livre": 1.36 }
+  }
+}

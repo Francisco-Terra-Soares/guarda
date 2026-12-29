@@ -1,0 +1,516 @@
+{
+  "versao": 1,
+  "avisos": ["O app complementa as aulas. Confirme dúvidas e correções com o professor.", "Nunca soque o ar travando o cotovelo em extensão total. Pare se sentir dor nas articulações.", "Faça o aquecimento antes dos rounds."],
+  "golpes": {
+    "1": "Jab",
+    "2": "Direto",
+    "3": "Gancho de esquerda",
+    "4": "Gancho de direita",
+    "5": "Uppercut de esquerda",
+    "6": "Uppercut de direita"
+  },
+  "fases": [
+    {
+      "fase": 1,
+      "titulo": "Base",
+      "semanas": [1, 4],
+      "fundamentos": ["base", "guarda", "passo", "jab", "direto", "bloqueio"],
+      "treinos": [
+        {
+          "id": "f1-base",
+          "fase": 1,
+          "titulo": "Montar a base",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "base"
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 3,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f1-guarda",
+          "fase": 1,
+          "titulo": "Fechar a guarda",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "guarda"
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 3,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f1-passo",
+          "fase": 1,
+          "titulo": "Andar sem perder a base",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "passo"
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 3,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f1-jab",
+          "fase": 1,
+          "titulo": "Jab reto e volta rápida",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "jab",
+              "instrucoes": ["Faça 10 repetições lentas de cada lado antes de acelerar."]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 3,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f1-direto",
+          "fase": 1,
+          "titulo": "Direto que nasce no pé",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "direto"
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 3,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f1-bloqueio",
+          "fase": 1,
+          "titulo": "Bloquear de olhos abertos",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "bloqueio",
+              "chamadas": ["bloqueio esquerda", "bloqueio direita"]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 3,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": 2,
+      "titulo": "Gancho e defesa",
+      "semanas": [5, 8],
+      "fundamentos": ["gancho", "esquiva", "aparar"],
+      "treinos": [
+        {
+          "id": "f2-gancho",
+          "fase": 2,
+          "titulo": "Gancho de esquerda com giro",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "gancho",
+              "instrucoes": ["Faça 10 repetições lentas de cada lado antes de acelerar."]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 4,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás", "3", "1-2-3", "1-esquiva-2", "2-3-2", "aparar-2"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f2-esquiva",
+          "fase": 2,
+          "titulo": "Esquivar uma palma",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "esquiva",
+              "instrucoes": ["Faça 10 repetições lentas de cada lado antes de acelerar."]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 4,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás", "3", "1-2-3", "1-esquiva-2", "2-3-2", "aparar-2"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f2-aparar",
+          "fase": 2,
+          "titulo": "Aparar e responder",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "aparar",
+              "chamadas": ["jab"]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 4,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás", "3", "1-2-3", "1-esquiva-2", "2-3-2", "aparar-2"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": 3,
+      "titulo": "Combinação",
+      "semanas": [9, 12],
+      "fundamentos": ["uppercut", "pendulo", "sair"],
+      "treinos": [
+        {
+          "id": "f3-uppercut",
+          "fase": 3,
+          "titulo": "Uppercut com as pernas",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "uppercut",
+              "instrucoes": ["Faça 10 repetições lentas de cada lado antes de acelerar."]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 4,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás", "3", "1-2-3", "1-esquiva-2", "2-3-2", "aparar-2", "1-2-5-2", "1-6-3-2", "pêndulo-3-2", "1-2-3-sair"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f3-pendulo",
+          "fase": 3,
+          "titulo": "Passar por baixo",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "pendulo",
+              "instrucoes": ["Faça 10 repetições lentas de cada lado antes de acelerar."]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 4,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás", "3", "1-2-3", "1-esquiva-2", "2-3-2", "aparar-2", "1-2-5-2", "1-6-3-2", "pêndulo-3-2", "1-2-3-sair"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        },
+        {
+          "id": "f3-sair",
+          "fase": 3,
+          "titulo": "Socar e sair pelo lado",
+          "blocos": [
+            {
+              "tipo": "aquecimento",
+              "duracaoSeg": 300,
+              "instrucoes": ["Mobilidade de ombros, quadril e tornozelos", "Corda imaginária", "Movimentação leve na base"]
+            },
+            {
+              "tipo": "tecnica",
+              "duracaoSeg": 420,
+              "fundamento": "sair",
+              "instrucoes": ["Faça 10 repetições lentas de cada lado antes de acelerar."]
+            },
+            {
+              "tipo": "sombra",
+              "rounds": 4,
+              "duracaoSeg": 120,
+              "descansoSeg": 45,
+              "chamadas": ["1", "2", "1-2", "1-1-2", "passo atrás", "3", "1-2-3", "1-esquiva-2", "2-3-2", "aparar-2", "1-2-5-2", "1-6-3-2", "pêndulo-3-2", "1-2-3-sair"]
+            },
+            {
+              "tipo": "condicionamento",
+              "duracaoSeg": 240,
+              "trocaSeg": 30,
+              "instrucoes": ["30 s de socos rápidos no lugar", "30 s de descanso ativo na base"]
+            },
+            {
+              "tipo": "alongamento",
+              "duracaoSeg": 180,
+              "instrucoes": ["Ombros", "Peitoral", "Panturrilha", "Respiração lenta"]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "semanas": [
+    {
+      "semana": 1,
+      "treinos": ["f1-base", "f1-guarda", "f1-base"]
+    },
+    {
+      "semana": 2,
+      "treinos": ["f1-jab", "f1-passo", "f1-guarda"]
+    },
+    {
+      "semana": 3,
+      "treinos": ["f1-direto", "f1-jab", "f1-passo"]
+    },
+    {
+      "semana": 4,
+      "treinos": ["f1-bloqueio", "f1-direto", "f1-jab"]
+    },
+    {
+      "semana": 5,
+      "treinos": ["f2-gancho", "f2-esquiva", "f2-gancho"]
+    },
+    {
+      "semana": 6,
+      "treinos": ["f2-esquiva", "f2-gancho", "f2-esquiva"]
+    },
+    {
+      "semana": 7,
+      "treinos": ["f2-aparar", "f2-esquiva", "f2-gancho"]
+    },
+    {
+      "semana": 8,
+      "treinos": ["f2-gancho", "f2-aparar", "f2-esquiva"]
+    },
+    {
+      "semana": 9,
+      "treinos": ["f3-uppercut", "f3-pendulo", "f3-uppercut"]
+    },
+    {
+      "semana": 10,
+      "treinos": ["f3-pendulo", "f3-uppercut", "f3-pendulo"]
+    },
+    {
+      "semana": 11,
+      "treinos": ["f3-sair", "f3-pendulo", "f3-uppercut"]
+    },
+    {
+      "semana": 12,
+      "treinos": ["f3-sair", "f3-uppercut", "f3-pendulo"]
+    }
+  ]
+}
