@@ -1,0 +1,96 @@
+/* Boas-vindas, Hoje, Semana e registros */
+.rotulo { display: block; font-weight: 600; margin-bottom: 6px; }
+.discreto { background: transparent; color: var(--giz-2); }
+.discreto.perigo { box-shadow: inset 0 0 0 2px var(--luva); color: var(--luva-texto); }
+button:disabled { opacity: .4; cursor: default; }
+.erro { color: var(--luva-texto); margin: 16px 0 0; }
+.dupla { display: flex; flex-wrap: wrap; gap: 8px; }
+.dupla > * { flex: 1 1 130px; }
+input[type=date] { width: 100%; min-height: 52px; padding: 0 12px; border: 1px solid var(--linha); border-radius: 10px; background: var(--lona-2); }
+button.voltar { padding: 0; background: none; font-weight: 400; }
+
+#checklist, #anotacoes { scroll-margin-top: 16px; }
+
+/* Progresso */
+.seq-numero { display: flex; align-items: center; gap: 14px; margin: 14px 0 20px; line-height: 1.3; }
+.seq-numero b { font: 700 64px/1 var(--condensada); font-variant-numeric: tabular-nums; }
+.gr-leitura { font-weight: 600; }
+.gr-area { position: relative; display: grid; grid-template-columns: repeat(12, 1fr); height: 150px; padding-left: 20px; border-bottom: 1px solid var(--linha); }
+.gr-area button { position: relative; min-height: 0; height: 100%; padding: 0; background: none; border-radius: 4px; display: flex; align-items: flex-end; justify-content: center; }
+.gr-area i { display: block; width: min(62%, 22px); border-radius: 4px 4px 0 0; background: #7f8696; }
+.gr-area [data-meta=true] i { background: var(--firme); }
+.gr-area [aria-pressed=true] { background: rgb(255 255 255 / .07); }
+.gr-meta { position: absolute; left: 20px; right: 0; height: 0; border-top: 1px dashed #596071; pointer-events: none; }
+.gr-meta b { position: absolute; left: -20px; top: -11px; font-size: 14px; line-height: 20px; font-weight: 400; color: var(--giz-2); }
+.gr-eixo { display: flex; justify-content: space-between; padding-left: 20px; margin: 6px 0 12px; font-size: 14px; color: var(--giz-2); }
+.estados { margin: 0; background: var(--lona-2); border-radius: 14px; padding: 0 16px; }
+.estados div { padding: 13px 0; }
+.estados div + div { border-top: 1px solid var(--linha); }
+.estados dt { display: flex; justify-content: space-between; align-items: baseline; font-weight: 600; }
+.estados dt b { font: 700 26px/1.1 var(--condensada); font-variant-numeric: tabular-nums; }
+.estados [data-estado=firme] dt { color: var(--firme); }
+.estados [data-estado=praticando] dt { color: var(--fita); }
+.estados dd { margin: 2px 0 0; color: var(--giz-2); font-size: 15px; line-height: 1.4; }
+
+/* Backup */
+.acoes { display: grid; gap: 10px; }
+.acoes button { min-height: 56px; }
+.confirma { margin: 0; }
+.confirma button { width: 100%; margin-top: 8px; min-height: 56px; }
+.confirma .perigo { background: var(--luva); color: #fff; }
+
+/* Boas-vindas */
+.boasvindas { display: flex; flex-direction: column; min-height: calc(100svh - 40px); }
+.boasvindas .mini { flex: 1 1 200px; min-height: 180px; margin: 8px 0 12px; }
+.boasvindas .rodape-fixo { margin-top: auto; }
+.boasvindas h1 { margin-bottom: 16px; outline: none; }
+
+/* Dias da semana */
+.dias { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.dias button { min-height: 56px; padding: 0; font-size: 15px; }
+.dias button[aria-pressed=true] { background: var(--giz); color: var(--lona); }
+
+/* Hoje */
+.feito { color: var(--firme); }
+.feitos { margin: 16px 0; }
+.correcao { margin: 12px 0; padding: 12px 14px; border-radius: 10px; background: #282110; color: var(--fita); overflow-wrap: anywhere; white-space: pre-line; }
+.sequencia { margin: 24px 0; }
+.painel.destaque { background: #13251d; }
+.painel.destaque h3 { color: var(--firme); }
+
+/* Semana */
+.semana li > * { display: grid; grid-template-columns: 46px 1fr auto; gap: 2px 12px; align-items: center; min-height: 68px; padding: 12px 16px; color: inherit; text-decoration: none; }
+.semana .dia { font-size: 14px; color: var(--giz-2); line-height: 1.3; }
+.semana .dia b { display: block; font: 700 18px/1.2 var(--condensada); color: var(--giz); }
+.semana .oque { min-width: 0; }
+.semana .oque strong, .semana .oque .resumo { display: block; overflow-wrap: anywhere; }
+.semana .estado { grid-column: auto; grid-row: auto; }
+.semana .quieto strong { color: var(--giz-2); font-weight: 400; }
+.semana .aula { background: #282110; }
+.semana .aula strong { color: var(--fita); }
+.semana .hoje { background: var(--lona-3); }
+.semana .hoje .dia b { color: var(--fita); }
+
+.medidas { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 14px; }
+.medidas li { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.medidas b { font-variant-numeric: tabular-nums; }
+.medidas i { flex: 1 0 100%; height: 8px; margin-top: 6px; border-radius: 4px; background: linear-gradient(var(--firme), var(--firme)) no-repeat 0 / calc(var(--parte) * 100%) 100% var(--lona-3); }
+
+/* Registros */
+.escolha { display: flex; flex-wrap: wrap; gap: 8px; }
+.escolha button { padding: 0 14px; font-size: 16px; font-weight: 400; }
+.escolha button[aria-pressed=true] { background: var(--giz); color: var(--lona); font-weight: 600; }
+.notas .opcoes button { min-height: 68px; font: 700 28px var(--condensada); }
+.notas .opcoes button[aria-pressed=true] { background: var(--giz); color: var(--lona); }
+.pontas { display: flex; justify-content: space-between; margin-top: 6px; color: var(--giz-2); font-size: 14px; }
+h2 > label { margin: 0; font-weight: inherit; }
+.sobre-barra { bottom: calc(var(--barra-alt) + env(safe-area-inset-bottom)); z-index: 1; }
+.das-aulas { list-style: none; padding: 0; margin: 0 0 20px; }
+.das-aulas .correcao { margin-bottom: 4px; }
+
+.historico .estado { grid-row: 1; }
+.historico .resumo, .historico .nota-livre { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.historico .nota-livre { font-size: 15px; line-height: 1.4; white-space: pre-line; }
+
+.pl-correcao { margin: 6px 0 0; color: var(--fita); font-size: 16px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.pl-correcao:empty { display: none; }

@@ -1,0 +1,84 @@
+/* Treino em tela cheia: preparo, player e fim */
+.cheia #barra { display: none; }
+.cheia main { padding-bottom: calc(env(safe-area-inset-bottom) + 20px); }
+.largo { width: 100%; min-height: 56px; margin-top: 10px; }
+.resumo-treino { margin: 10px 0 20px; }
+.total { font-weight: 600; }
+.campos { display: grid; gap: 18px; }
+.campos + .campo, .campo + .campo { margin-top: 18px; }
+.campos > .campo { margin-top: 0; }
+.campo .rotulo { display: block; font-weight: 600; margin-bottom: 6px; }
+.painel .campo .opcoes { background: var(--lona); }
+.campo input[type=range] { width: 100%; height: 48px; accent-color: var(--fita); }
+.contador { display: grid; grid-template-columns: 56px 1fr 56px; align-items: center; text-align: center; }
+.contador button { min-height: 56px; padding: 0; font-size: 28px; line-height: 1; }
+.contador button:disabled { opacity: .35; }
+.contador output { font: 700 34px/1 var(--condensada); font-variant-numeric: tabular-nums; }
+summary { min-height: 32px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+summary::after { content: "+"; margin-left: auto; font-size: 24px; color: var(--giz-2); }
+details[open] summary { margin-bottom: 16px; }
+details[open] summary::after { content: "−"; }
+.rodape-fixo { position: sticky; bottom: 0; padding: 16px 0 calc(env(safe-area-inset-bottom) + 8px); background: linear-gradient(transparent, var(--lona) 22%); }
+
+.player {
+  --cor: var(--giz);
+  position: fixed; inset: 0; z-index: 20;
+  display: flex; flex-direction: column;
+  padding: 0 16px calc(env(safe-area-inset-bottom) + 14px);
+  background: var(--lona);
+}
+/* A cor do fundo diz de longe se é hora de lutar, descansar ou se preparar */
+.player[data-tipo=round] { --cor: var(--luva-texto); background: #2a1716; }
+.player[data-tipo=descanso] { --cor: var(--firme); background: #13251d; }
+.player[data-tipo=preparar] { --cor: var(--fita); background: #282110; }
+.pl-barra { height: 6px; margin: 0 -16px; background: rgb(255 255 255 / .1); }
+.pl-barra i { display: block; height: 100%; background: var(--giz); transform-origin: left; transform: scaleX(0); }
+.pl-topo { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 14px; padding-top: calc(env(safe-area-inset-top) + 12px); }
+.pl-nome { font-size: 27px; }
+.pl-conta { margin: 0; color: var(--giz-2); font-size: 16px; }
+.pl-aviso { margin: 4px 0; color: var(--fita); font-size: 15px; line-height: 1.3; }
+.pl-tempo {
+  font: 700 clamp(104px, 36vw, 190px)/.95 var(--condensada);
+  font-variant-numeric: tabular-nums; text-align: center; color: var(--cor);
+}
+.pl-meio { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.mini { flex: 1; min-height: 120px; position: relative; }
+.mini canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mini canvas.volta { animation: volta .45s; }
+@keyframes volta { from { opacity: 0; } }
+.pl-textos { min-height: 104px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 4px 0 12px; }
+.pl-frase { font: 700 40px/1.05 var(--condensada); display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; }
+.pl-frase.texto { display: block; font-size: 27px; text-wrap: balance; }
+.pl-frase.golpes { font-size: 56px; }
+.pl-frase .palavra { font-size: 38px; align-self: center; }
+.pl-frase span.agora { color: var(--fita); }
+.pl-nomes { margin: 6px 0 0; color: var(--giz-2); font-size: 16px; line-height: 1.35; }
+.pl-nomes:empty { display: none; }
+.sem-boneco .mini { display: none; }
+.sem-boneco .pl-textos { flex: 1; }
+.sem-boneco .pl-frase.texto { font-size: 38px; }
+.sem-boneco .pl-nomes { font-size: 19px; margin-top: 14px; }
+.pl-botoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pl-botoes button { min-height: 60px; padding: 0 8px; background: rgb(255 255 255 / .12); font-size: 18px; }
+.pl-botoes .pl-pausa { grid-column: 1 / -1; min-height: 76px; font-size: 25px; background: var(--giz); color: var(--lona); }
+.player.pausado .pl-pausa { background: var(--luva); color: #fff; }
+.player.pausado .pl-tempo { opacity: .5; }
+.pl-pergunta { position: absolute; inset: 0; z-index: 2; display: grid; align-content: center; gap: 12px; padding: 24px; background: rgb(15 17 21 / .94); }
+.pl-pergunta[hidden] { display: none; }
+.pl-pergunta p { font: 700 32px/1.1 var(--condensada); text-align: center; margin-bottom: 12px; }
+.pl-pergunta button { min-height: 72px; font-size: 21px; }
+
+@media (min-width: 700px) {
+  .player { padding-inline: max(16px, calc(50vw - 340px)); }
+  .pl-barra { margin-inline: calc(-1 * max(16px, 50vw - 340px)); }
+}
+/* Celular deitado: tempo e botões de um lado, boneco do outro */
+@media (orientation: landscape) and (max-height: 560px) {
+  .player { display: grid; grid-template: auto auto 1fr auto / 1fr 1fr; column-gap: 20px; padding-inline: max(16px, env(safe-area-inset-left)); }
+  .pl-barra { grid-column: 1 / -1; margin-inline: -16px; }
+  .pl-topo { grid-area: 2 / 1; }
+  .pl-tempo { grid-area: 3 / 1; align-self: center; font-size: clamp(84px, 38vh, 150px); }
+  .pl-meio { grid-area: 2 / 2 / 5 / 3; }
+  .pl-botoes { grid-area: 4 / 1; grid-template-columns: repeat(3, 1fr); }
+  .pl-botoes button, .pl-botoes .pl-pausa { grid-column: auto; min-height: 60px; font-size: 16px; line-height: 1.15; }
+}
